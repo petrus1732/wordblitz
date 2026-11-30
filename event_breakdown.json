@@ -43854,6 +43854,16 @@
         "id": "4-words-2026-11-23",
         "name": "4+ Words",
         "date": "2026-11-23"
+      },
+      {
+        "id": "5-bonus-2026-11-25",
+        "name": "5+ Bonus",
+        "date": "2026-11-25"
+      },
+      {
+        "id": "quadruple-bonus-2026-11-28",
+        "name": "Quadruple Bonus",
+        "date": "2026-11-28"
       }
     ],
     "players": [
@@ -43911,10 +43921,20 @@
             "rank": 3,
             "score": 8745,
             "points": 52
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 2,
+            "score": 25238,
+            "points": 56
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 1,
+            "score": 26519,
+            "points": 60
           }
         },
-        "total": 580,
-        "totalScore": 198369
+        "total": 696,
+        "totalScore": 250126
       },
       {
         "playerId": "13d27d58144a648163eaf818ac35c332",
@@ -43970,10 +43990,20 @@
             "rank": 1,
             "score": 10129,
             "points": 60
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 1,
+            "score": 25792,
+            "points": 60
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 3,
+            "score": 23878,
+            "points": 52
           }
         },
-        "total": 576,
-        "totalScore": 203275
+        "total": 688,
+        "totalScore": 252945
       },
       {
         "playerId": "3b0f13b4cba146f2372524ff3b19c6fe",
@@ -44029,10 +44059,20 @@
             "rank": 2,
             "score": 8916,
             "points": 56
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 3,
+            "score": 23659,
+            "points": 52
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 5,
+            "score": 23389,
+            "points": 44
           }
         },
-        "total": 496,
-        "totalScore": 178694
+        "total": 592,
+        "totalScore": 225742
       },
       {
         "playerId": "d920213885f59abd9b181514e8ed0231",
@@ -44088,10 +44128,20 @@
             "rank": 6,
             "score": 7582,
             "points": 40
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 7,
+            "score": 19108,
+            "points": 36
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 2,
+            "score": 24646,
+            "points": 56
           }
         },
-        "total": 456,
-        "totalScore": 171362
+        "total": 548,
+        "totalScore": 215116
       },
       {
         "playerId": "f5b76a1207cd52e580007eb2d7fcc6fa",
@@ -44147,69 +44197,20 @@
             "rank": 5,
             "score": 7648,
             "points": 44
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 8,
+            "score": 18617,
+            "points": 32
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 15,
+            "score": 18830,
+            "points": 4
           }
         },
-        "total": 372,
-        "totalScore": 161964
-      },
-      {
-        "playerId": "0f7455b7ea9925a9a50a2fa90060756d",
-        "name": "譚柏堯",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/21610652-0f7455b7ea9925a9a50a2fa90060756d",
-        "scores": {
-          "blitz-round-2026-11-02": {
-            "rank": 9,
-            "score": 13451,
-            "points": 28
-          },
-          "evolution-2026-11-04": {
-            "rank": 7,
-            "score": 12690,
-            "points": 36
-          },
-          "inspiration-2026-11-07": {
-            "rank": 5,
-            "score": 15337,
-            "points": 44
-          },
-          "4-words-2026-11-09": {
-            "rank": 8,
-            "score": 11082,
-            "points": 32
-          },
-          "5-bonus-2026-11-11": {
-            "rank": 9,
-            "score": 18985,
-            "points": 28
-          },
-          "quadruple-bonus-2026-11-14": {
-            "rank": 11,
-            "score": 37724,
-            "points": 20
-          },
-          "blitz-round-2026-11-16": {
-            "rank": 10,
-            "score": 13350,
-            "points": 24
-          },
-          "evolution-2026-11-18": {
-            "rank": 8,
-            "score": 12062,
-            "points": 32
-          },
-          "inspiration-2026-11-21": {
-            "rank": 4,
-            "score": 15853,
-            "points": 48
-          },
-          "4-words-2026-11-23": {
-            "rank": 8,
-            "score": 7144,
-            "points": 32
-          }
-        },
-        "total": 324,
-        "totalScore": 157678
+        "total": 408,
+        "totalScore": 199411
       },
       {
         "playerId": "98610e86acb0a629da17f0993ec0fd50",
@@ -44265,10 +44266,89 @@
             "rank": 16,
             "score": 6433,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 4,
+            "score": 21348,
+            "points": 48
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 6,
+            "score": 23014,
+            "points": 40
           }
         },
-        "total": 304,
-        "totalScore": 161764
+        "total": 392,
+        "totalScore": 206126
+      },
+      {
+        "playerId": "0f7455b7ea9925a9a50a2fa90060756d",
+        "name": "譚柏堯",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/21610652-0f7455b7ea9925a9a50a2fa90060756d",
+        "scores": {
+          "blitz-round-2026-11-02": {
+            "rank": 9,
+            "score": 13451,
+            "points": 28
+          },
+          "evolution-2026-11-04": {
+            "rank": 7,
+            "score": 12690,
+            "points": 36
+          },
+          "inspiration-2026-11-07": {
+            "rank": 5,
+            "score": 15337,
+            "points": 44
+          },
+          "4-words-2026-11-09": {
+            "rank": 8,
+            "score": 11082,
+            "points": 32
+          },
+          "5-bonus-2026-11-11": {
+            "rank": 9,
+            "score": 18985,
+            "points": 28
+          },
+          "quadruple-bonus-2026-11-14": {
+            "rank": 11,
+            "score": 37724,
+            "points": 20
+          },
+          "blitz-round-2026-11-16": {
+            "rank": 10,
+            "score": 13350,
+            "points": 24
+          },
+          "evolution-2026-11-18": {
+            "rank": 8,
+            "score": 12062,
+            "points": 32
+          },
+          "inspiration-2026-11-21": {
+            "rank": 4,
+            "score": 15853,
+            "points": 48
+          },
+          "4-words-2026-11-23": {
+            "rank": 8,
+            "score": 7144,
+            "points": 32
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 9,
+            "score": 18463,
+            "points": 28
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 9,
+            "score": 20390,
+            "points": 28
+          }
+        },
+        "total": 380,
+        "totalScore": 196531
       },
       {
         "playerId": "2923a7c3990777f6e12bacee960e1d72",
@@ -44324,10 +44404,20 @@
             "rank": 9,
             "score": 7143,
             "points": 28
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 10,
+            "score": 18098,
+            "points": 24
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 8,
+            "score": 20741,
+            "points": 32
           }
         },
-        "total": 264,
-        "totalScore": 151101
+        "total": 320,
+        "totalScore": 189940
       },
       {
         "playerId": "c8e2e46a7e6e8394b1aa20ef5aef061a",
@@ -44383,10 +44473,20 @@
             "rank": 7,
             "score": 7415,
             "points": 36
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 12,
+            "score": 17113,
+            "points": 16
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 10,
+            "score": 20329,
+            "points": 24
           }
         },
-        "total": 248,
-        "totalScore": 154196
+        "total": 288,
+        "totalScore": 191638
       },
       {
         "playerId": "676c8b8d1048a9b6f7dbb24b8c80b30c",
@@ -44442,10 +44542,20 @@
             "rank": 10,
             "score": 7031,
             "points": 24
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 11,
+            "score": 17327,
+            "points": 20
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 16,
+            "score": 18414,
+            "points": 0
           }
         },
-        "total": 240,
-        "totalScore": 145974
+        "total": 260,
+        "totalScore": 181715
       },
       {
         "playerId": "cb27ebcceb2fdb35c20b98ea31f76472",
@@ -44471,10 +44581,15 @@
             "rank": 4,
             "score": 8546,
             "points": 48
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 5,
+            "score": 21117,
+            "points": 44
           }
         },
-        "total": 184,
-        "totalScore": 87828
+        "total": 228,
+        "totalScore": 108945
       },
       {
         "playerId": "4c4b0872dc5e9964b8715ff68a609854",
@@ -44525,10 +44640,74 @@
             "rank": 11,
             "score": 6803,
             "points": 20
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 13,
+            "score": 16848,
+            "points": 12
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 11,
+            "score": 19379,
+            "points": 20
           }
         },
-        "total": 180,
-        "totalScore": 131763
+        "total": 212,
+        "totalScore": 167990
+      },
+      {
+        "playerId": "a0055187308a6831e6d914375d961273",
+        "name": "Darisch Rian F. Teñoso",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/38383096-a0055187308a6831e6d914375d961273",
+        "scores": {
+          "blitz-round-2026-11-02": {
+            "rank": 27,
+            "score": 5906,
+            "points": 0
+          },
+          "inspiration-2026-11-07": {
+            "rank": 22,
+            "score": 3788,
+            "points": 0
+          },
+          "4-words-2026-11-09": {
+            "rank": 31,
+            "score": 1066,
+            "points": 0
+          },
+          "5-bonus-2026-11-11": {
+            "rank": 7,
+            "score": 19969,
+            "points": 36
+          },
+          "quadruple-bonus-2026-11-14": {
+            "rank": 5,
+            "score": 44006,
+            "points": 44
+          },
+          "inspiration-2026-11-21": {
+            "rank": 12,
+            "score": 14316,
+            "points": 16
+          },
+          "4-words-2026-11-23": {
+            "rank": 23,
+            "score": 5193,
+            "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 6,
+            "score": 20431,
+            "points": 40
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 4,
+            "score": 23485,
+            "points": 48
+          }
+        },
+        "total": 184,
+        "totalScore": 138160
       },
       {
         "playerId": "630645abeeda490b1745d81ca6fa7850",
@@ -44584,54 +44763,20 @@
             "rank": 14,
             "score": 6574,
             "points": 8
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 14,
+            "score": 16632,
+            "points": 8
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 13,
+            "score": 19003,
+            "points": 12
           }
         },
-        "total": 96,
-        "totalScore": 139025
-      },
-      {
-        "playerId": "a0055187308a6831e6d914375d961273",
-        "name": "Darisch Rian F. Teñoso",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/38383096-a0055187308a6831e6d914375d961273",
-        "scores": {
-          "blitz-round-2026-11-02": {
-            "rank": 27,
-            "score": 5906,
-            "points": 0
-          },
-          "inspiration-2026-11-07": {
-            "rank": 22,
-            "score": 3788,
-            "points": 0
-          },
-          "4-words-2026-11-09": {
-            "rank": 31,
-            "score": 1066,
-            "points": 0
-          },
-          "5-bonus-2026-11-11": {
-            "rank": 7,
-            "score": 19969,
-            "points": 36
-          },
-          "quadruple-bonus-2026-11-14": {
-            "rank": 5,
-            "score": 44006,
-            "points": 44
-          },
-          "inspiration-2026-11-21": {
-            "rank": 12,
-            "score": 14316,
-            "points": 16
-          },
-          "4-words-2026-11-23": {
-            "rank": 23,
-            "score": 5193,
-            "points": 0
-          }
-        },
-        "total": 96,
-        "totalScore": 94244
+        "total": 116,
+        "totalScore": 174660
       },
       {
         "playerId": "6db5d348a7fe7079e871fd8af0c91347",
@@ -44687,64 +44832,20 @@
             "rank": 20,
             "score": 5779,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 23,
+            "score": 12713,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 7,
+            "score": 20794,
+            "points": 36
           }
         },
-        "total": 76,
-        "totalScore": 135603
-      },
-      {
-        "playerId": "name:Paula Jane",
-        "name": "Paula Jane",
-        "avatar": "",
-        "scores": {
-          "blitz-round-2026-11-02": {
-            "rank": 13,
-            "score": 12628,
-            "points": 12
-          },
-          "evolution-2026-11-04": {
-            "rank": 12,
-            "score": 11665,
-            "points": 16
-          },
-          "inspiration-2026-11-07": {
-            "rank": 18,
-            "score": 11683,
-            "points": 0
-          },
-          "4-words-2026-11-09": {
-            "rank": 12,
-            "score": 10098,
-            "points": 16
-          },
-          "quadruple-bonus-2026-11-14": {
-            "rank": 17,
-            "score": 32582,
-            "points": 0
-          },
-          "blitz-round-2026-11-16": {
-            "rank": 17,
-            "score": 11365,
-            "points": 0
-          },
-          "evolution-2026-11-18": {
-            "rank": 13,
-            "score": 10994,
-            "points": 12
-          },
-          "inspiration-2026-11-21": {
-            "rank": 20,
-            "score": 11222,
-            "points": 0
-          },
-          "4-words-2026-11-23": {
-            "rank": 13,
-            "score": 6648,
-            "points": 12
-          }
-        },
-        "total": 68,
-        "totalScore": 118885
+        "total": 112,
+        "totalScore": 169110
       },
       {
         "playerId": "d247b8ebeefb0f030bcd0bc582720e9c",
@@ -44800,29 +44901,84 @@
             "rank": 15,
             "score": 6533,
             "points": 4
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 19,
+            "score": 15613,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 12,
+            "score": 19188,
+            "points": 16
           }
         },
-        "total": 52,
-        "totalScore": 132535
+        "total": 68,
+        "totalScore": 167336
       },
       {
-        "playerId": "name:Will Anderson",
-        "name": "Will Anderson",
+        "playerId": "name:Paula Jane",
+        "name": "Paula Jane",
         "avatar": "",
         "scores": {
-          "5-bonus-2026-11-11": {
-            "rank": 3,
-            "score": 23692,
-            "points": 52
+          "blitz-round-2026-11-02": {
+            "rank": 13,
+            "score": 12628,
+            "points": 12
+          },
+          "evolution-2026-11-04": {
+            "rank": 12,
+            "score": 11665,
+            "points": 16
+          },
+          "inspiration-2026-11-07": {
+            "rank": 18,
+            "score": 11683,
+            "points": 0
+          },
+          "4-words-2026-11-09": {
+            "rank": 12,
+            "score": 10098,
+            "points": 16
           },
           "quadruple-bonus-2026-11-14": {
-            "rank": 22,
-            "score": 27392,
+            "rank": 17,
+            "score": 32582,
+            "points": 0
+          },
+          "blitz-round-2026-11-16": {
+            "rank": 17,
+            "score": 11365,
+            "points": 0
+          },
+          "evolution-2026-11-18": {
+            "rank": 13,
+            "score": 10994,
+            "points": 12
+          },
+          "inspiration-2026-11-21": {
+            "rank": 20,
+            "score": 11222,
+            "points": 0
+          },
+          "4-words-2026-11-23": {
+            "rank": 13,
+            "score": 6648,
+            "points": 12
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 18,
+            "score": 16295,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 17,
+            "score": 18406,
             "points": 0
           }
         },
-        "total": 52,
-        "totalScore": 51084
+        "total": 68,
+        "totalScore": 153586
       },
       {
         "playerId": "82d7d89cdfdc4bd0f359b894e998cf98",
@@ -44878,10 +45034,39 @@
             "rank": 18,
             "score": 6175,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 16,
+            "score": 16413,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 14,
+            "score": 18911,
+            "points": 8
           }
         },
-        "total": 48,
-        "totalScore": 138198
+        "total": 56,
+        "totalScore": 173522
+      },
+      {
+        "playerId": "name:Will Anderson",
+        "name": "Will Anderson",
+        "avatar": "",
+        "scores": {
+          "5-bonus-2026-11-11": {
+            "rank": 3,
+            "score": 23692,
+            "points": 52
+          },
+          "quadruple-bonus-2026-11-14": {
+            "rank": 22,
+            "score": 27392,
+            "points": 0
+          }
+        },
+        "total": 52,
+        "totalScore": 51084
       },
       {
         "playerId": "03eb22e02ed8c526684e084b56c264dd",
@@ -44975,10 +45160,15 @@
             "rank": 19,
             "score": 5786,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 15,
+            "score": 16443,
+            "points": 4
           }
         },
-        "total": 16,
-        "totalScore": 107614
+        "total": 20,
+        "totalScore": 124057
       },
       {
         "playerId": "80a6071ed909d18dc4615b03b50adcc6",
@@ -45004,10 +45194,15 @@
             "rank": 21,
             "score": 5706,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 17,
+            "score": 16323,
+            "points": 0
           }
         },
         "total": 12,
-        "totalScore": 41226
+        "totalScore": 57549
       },
       {
         "playerId": "fa4f087878c6b4623e74821656f628c5",
@@ -45081,10 +45276,20 @@
             "rank": 17,
             "score": 6195,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 20,
+            "score": 15283,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 19,
+            "score": 16210,
+            "points": 0
           }
         },
         "total": 4,
-        "totalScore": 33131
+        "totalScore": 64624
       },
       {
         "playerId": "7c725404ee3b78ec4dbf4c9aa7232e1a",
@@ -45110,10 +45315,15 @@
             "rank": 19,
             "score": 32429,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 22,
+            "score": 13832,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 68379
+        "totalScore": 82211
       },
       {
         "playerId": "800eca46a100354927f4d80b577a8f0e",
@@ -45149,10 +45359,15 @@
             "rank": 18,
             "score": 11441,
             "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 21,
+            "score": 15289,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 61370
+        "totalScore": 76659
       },
       {
         "playerId": "e455e647ad1de9774a8d728de7dd8c2c",
@@ -45183,10 +45398,15 @@
             "rank": 22,
             "score": 10116,
             "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 22,
+            "score": 15086,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 60349
+        "totalScore": 75435
       },
       {
         "playerId": "name:All Players",
@@ -45242,10 +45462,20 @@
             "rank": 0,
             "score": 1969,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 0,
+            "score": 4844,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 0,
+            "score": 6376,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 46937
+        "totalScore": 58157
       },
       {
         "playerId": "af7ce3333c4c8229676bf7ef0dd32a8e",
@@ -45296,10 +45526,49 @@
             "rank": 26,
             "score": 3472,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 24,
+            "score": 4361,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 27,
+            "score": 7752,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 43617
+        "totalScore": 55730
+      },
+      {
+        "playerId": "91c00e853e43dadbd6a5fedf16181d7c",
+        "name": "Heather Ritchie",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19953664-91c00e853e43dadbd6a5fedf16181d7c",
+        "scores": {
+          "blitz-round-2026-11-02": {
+            "rank": 25,
+            "score": 6607,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-14": {
+            "rank": 23,
+            "score": 23704,
+            "points": 0
+          },
+          "inspiration-2026-11-21": {
+            "rank": 24,
+            "score": 9342,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 23,
+            "score": 13903,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 53556
       },
       {
         "playerId": "name:Mary Rankin",
@@ -45350,34 +45619,20 @@
             "rank": 27,
             "score": 3107,
             "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 40738
-      },
-      {
-        "playerId": "91c00e853e43dadbd6a5fedf16181d7c",
-        "name": "Heather Ritchie",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19953664-91c00e853e43dadbd6a5fedf16181d7c",
-        "scores": {
-          "blitz-round-2026-11-02": {
+          },
+          "5-bonus-2026-11-25": {
             "rank": 25,
-            "score": 6607,
+            "score": 4146,
             "points": 0
           },
-          "quadruple-bonus-2026-11-14": {
-            "rank": 23,
-            "score": 23704,
-            "points": 0
-          },
-          "inspiration-2026-11-21": {
-            "rank": 24,
-            "score": 9342,
+          "quadruple-bonus-2026-11-28": {
+            "rank": 29,
+            "score": 6344,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 39653
+        "totalScore": 51228
       },
       {
         "playerId": "c5c566db8c7fc2945582a24a02851082",
@@ -45398,10 +45653,15 @@
             "rank": 16,
             "score": 11868,
             "points": 0
+          },
+          "5-bonus-2026-11-25": {
+            "rank": 21,
+            "score": 13895,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 32548
+        "totalScore": 46443
       },
       {
         "playerId": "cdfc2df2cbaf760f9e0b57c6f8603791",
@@ -45445,6 +45705,49 @@
         },
         "total": 0,
         "totalScore": 24750
+      },
+      {
+        "playerId": "4e959007fc0b3837482c69596ac2e227",
+        "name": "Emma Drysdale",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/47862587-4e959007fc0b3837482c69596ac2e227",
+        "scores": {
+          "evolution-2026-11-18": {
+            "rank": 27,
+            "score": 5903,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 18,
+            "score": 16711,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 22614
+      },
+      {
+        "playerId": "name:Sarah Selwood",
+        "name": "Sarah Selwood",
+        "avatar": "",
+        "scores": {
+          "evolution-2026-11-04": {
+            "rank": 26,
+            "score": 5739,
+            "points": 0
+          },
+          "inspiration-2026-11-07": {
+            "rank": 25,
+            "score": 889,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 20,
+            "score": 15706,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 22334
       },
       {
         "playerId": "824f5426a0957ecb26741b1c7a713662",
@@ -45571,6 +45874,44 @@
         "totalScore": 14184
       },
       {
+        "playerId": "9afda31748c57483a1da09d9cc0bd01e",
+        "name": "Nera M Ak",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20723020-9afda31748c57483a1da09d9cc0bd01e",
+        "scores": {
+          "5-bonus-2026-11-11": {
+            "rank": 24,
+            "score": 2338,
+            "points": 0
+          },
+          "evolution-2026-11-18": {
+            "rank": 29,
+            "score": 4351,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 28,
+            "score": 6919,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 13608
+      },
+      {
+        "playerId": "88161fa6b6f54bca570cd2b99074fb91",
+        "name": "Anmarie Havens",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19412570-88161fa6b6f54bca570cd2b99074fb91",
+        "scores": {
+          "quadruple-bonus-2026-11-28": {
+            "rank": 24,
+            "score": 13313,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 13313
+      },
+      {
         "playerId": "name:Sarah Evelyn Laprade",
         "name": "Sarah Evelyn Laprade",
         "avatar": "",
@@ -45590,6 +45931,20 @@
         "totalScore": 13251
       },
       {
+        "playerId": "e4f2100a248b2d4c37e05438aa6035c0",
+        "name": "Scott Storms",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/121370569-e4f2100a248b2d4c37e05438aa6035c0",
+        "scores": {
+          "quadruple-bonus-2026-11-28": {
+            "rank": 25,
+            "score": 12814,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 12814
+      },
+      {
         "playerId": "d8558d302344b466640b9e90ae193d0d",
         "name": "Zab Liz Noel",
         "avatar": "https://storage.googleapis.com/wbuserimages/prod/51320747-d8558d302344b466640b9e90ae193d0d",
@@ -45602,6 +45957,25 @@
         },
         "total": 0,
         "totalScore": 11610
+      },
+      {
+        "playerId": "name:GoldSphynx4846",
+        "name": "GoldSphynx4846",
+        "avatar": "",
+        "scores": {
+          "5-bonus-2026-11-25": {
+            "rank": 26,
+            "score": 3354,
+            "points": 0
+          },
+          "quadruple-bonus-2026-11-28": {
+            "rank": 26,
+            "score": 7926,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 11280
       },
       {
         "playerId": "72fa75a07f88a9fd77ee2af82e33efd3",
@@ -45679,44 +46053,6 @@
         "totalScore": 6706
       },
       {
-        "playerId": "9afda31748c57483a1da09d9cc0bd01e",
-        "name": "Nera M Ak",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20723020-9afda31748c57483a1da09d9cc0bd01e",
-        "scores": {
-          "5-bonus-2026-11-11": {
-            "rank": 24,
-            "score": 2338,
-            "points": 0
-          },
-          "evolution-2026-11-18": {
-            "rank": 29,
-            "score": 4351,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 6689
-      },
-      {
-        "playerId": "name:Sarah Selwood",
-        "name": "Sarah Selwood",
-        "avatar": "",
-        "scores": {
-          "evolution-2026-11-04": {
-            "rank": 26,
-            "score": 5739,
-            "points": 0
-          },
-          "inspiration-2026-11-07": {
-            "rank": 25,
-            "score": 889,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 6628
-      },
-      {
         "playerId": "6c7c3649b1dbfe3c89438b138986d789",
         "name": "Alfred Brian Agaba",
         "avatar": "https://storage.googleapis.com/wbuserimages/prod/62274970-6c7c3649b1dbfe3c89438b138986d789",
@@ -45729,20 +46065,6 @@
         },
         "total": 0,
         "totalScore": 6000
-      },
-      {
-        "playerId": "4e959007fc0b3837482c69596ac2e227",
-        "name": "Emma Drysdale",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/47862587-4e959007fc0b3837482c69596ac2e227",
-        "scores": {
-          "evolution-2026-11-18": {
-            "rank": 27,
-            "score": 5903,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 5903
       },
       {
         "playerId": "name:Jessica Yarger",
