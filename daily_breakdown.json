@@ -98192,6 +98192,9 @@
       },
       {
         "date": "2026-12-25"
+      },
+      {
+        "date": "2026-12-26"
       }
     ],
     "players": [
@@ -98324,10 +98327,15 @@
             "rank": 2,
             "score": 2358,
             "points": 15
+          },
+          "2026-12-26": {
+            "rank": 1,
+            "score": 1319,
+            "points": 38
           }
         },
-        "total": 428,
-        "totalScore": 55166
+        "total": 466,
+        "totalScore": 56485
       },
       {
         "playerId": "f33247461c13011c6c8465f7aed94ddc",
@@ -98458,144 +98466,15 @@
             "rank": 1,
             "score": 2491,
             "points": 19
+          },
+          "2026-12-26": {
+            "rank": 2,
+            "score": 1289,
+            "points": 30
           }
         },
-        "total": 391,
-        "totalScore": 53719
-      },
-      {
-        "playerId": "d920213885f59abd9b181514e8ed0231",
-        "name": "Lewis",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/94334483-d920213885f59abd9b181514e8ed0231",
-        "scores": {
-          "2026-12-01": {
-            "rank": 5,
-            "score": 2274,
-            "points": 6
-          },
-          "2026-12-02": {
-            "rank": 4,
-            "score": 1865,
-            "points": 7
-          },
-          "2026-12-03": {
-            "rank": 11,
-            "score": 2123,
-            "points": 0
-          },
-          "2026-12-04": {
-            "rank": 2,
-            "score": 1636,
-            "points": 15
-          },
-          "2026-12-05": {
-            "rank": 3,
-            "score": 2344,
-            "points": 22
-          },
-          "2026-12-06": {
-            "rank": 4,
-            "score": 1104,
-            "points": 7
-          },
-          "2026-12-07": {
-            "rank": 4,
-            "score": 1176,
-            "points": 7
-          },
-          "2026-12-08": {
-            "rank": 8,
-            "score": 1857,
-            "points": 3
-          },
-          "2026-12-09": {
-            "rank": 4,
-            "score": 1247,
-            "points": 7
-          },
-          "2026-12-10": {
-            "rank": 6,
-            "score": 4234,
-            "points": 5
-          },
-          "2026-12-11": {
-            "rank": 4,
-            "score": 1428,
-            "points": 7
-          },
-          "2026-12-12": {
-            "rank": 1,
-            "score": 1700,
-            "points": 38
-          },
-          "2026-12-13": {
-            "rank": 9,
-            "score": 1595,
-            "points": 2
-          },
-          "2026-12-14": {
-            "rank": 5,
-            "score": 951,
-            "points": 6
-          },
-          "2026-12-15": {
-            "rank": 4,
-            "score": 1450,
-            "points": 7
-          },
-          "2026-12-16": {
-            "rank": 2,
-            "score": 2437,
-            "points": 15
-          },
-          "2026-12-17": {
-            "rank": 5,
-            "score": 2011,
-            "points": 6
-          },
-          "2026-12-18": {
-            "rank": 8,
-            "score": 3511,
-            "points": 3
-          },
-          "2026-12-19": {
-            "rank": 4,
-            "score": 2640,
-            "points": 14
-          },
-          "2026-12-20": {
-            "rank": 7,
-            "score": 1142,
-            "points": 4
-          },
-          "2026-12-21": {
-            "rank": 6,
-            "score": 1895,
-            "points": 5
-          },
-          "2026-12-22": {
-            "rank": 5,
-            "score": 1231,
-            "points": 6
-          },
-          "2026-12-23": {
-            "rank": 6,
-            "score": 2043,
-            "points": 5
-          },
-          "2026-12-24": {
-            "rank": 4,
-            "score": 1353,
-            "points": 7
-          },
-          "2026-12-25": {
-            "rank": 4,
-            "score": 2029,
-            "points": 7
-          }
-        },
-        "total": 211,
-        "totalScore": 47276
+        "total": 421,
+        "totalScore": 55008
       },
       {
         "playerId": "3b0f13b4cba146f2372524ff3b19c6fe",
@@ -98726,10 +98605,154 @@
             "rank": 9,
             "score": 1721,
             "points": 2
+          },
+          "2026-12-26": {
+            "rank": 4,
+            "score": 1178,
+            "points": 14
           }
         },
-        "total": 210,
-        "totalScore": 48136
+        "total": 224,
+        "totalScore": 49314
+      },
+      {
+        "playerId": "d920213885f59abd9b181514e8ed0231",
+        "name": "Lewis",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/94334483-d920213885f59abd9b181514e8ed0231",
+        "scores": {
+          "2026-12-01": {
+            "rank": 5,
+            "score": 2274,
+            "points": 6
+          },
+          "2026-12-02": {
+            "rank": 4,
+            "score": 1865,
+            "points": 7
+          },
+          "2026-12-03": {
+            "rank": 11,
+            "score": 2123,
+            "points": 0
+          },
+          "2026-12-04": {
+            "rank": 2,
+            "score": 1636,
+            "points": 15
+          },
+          "2026-12-05": {
+            "rank": 3,
+            "score": 2344,
+            "points": 22
+          },
+          "2026-12-06": {
+            "rank": 4,
+            "score": 1104,
+            "points": 7
+          },
+          "2026-12-07": {
+            "rank": 4,
+            "score": 1176,
+            "points": 7
+          },
+          "2026-12-08": {
+            "rank": 8,
+            "score": 1857,
+            "points": 3
+          },
+          "2026-12-09": {
+            "rank": 4,
+            "score": 1247,
+            "points": 7
+          },
+          "2026-12-10": {
+            "rank": 6,
+            "score": 4234,
+            "points": 5
+          },
+          "2026-12-11": {
+            "rank": 4,
+            "score": 1428,
+            "points": 7
+          },
+          "2026-12-12": {
+            "rank": 1,
+            "score": 1700,
+            "points": 38
+          },
+          "2026-12-13": {
+            "rank": 9,
+            "score": 1595,
+            "points": 2
+          },
+          "2026-12-14": {
+            "rank": 5,
+            "score": 951,
+            "points": 6
+          },
+          "2026-12-15": {
+            "rank": 4,
+            "score": 1450,
+            "points": 7
+          },
+          "2026-12-16": {
+            "rank": 2,
+            "score": 2437,
+            "points": 15
+          },
+          "2026-12-17": {
+            "rank": 5,
+            "score": 2011,
+            "points": 6
+          },
+          "2026-12-18": {
+            "rank": 8,
+            "score": 3511,
+            "points": 3
+          },
+          "2026-12-19": {
+            "rank": 4,
+            "score": 2640,
+            "points": 14
+          },
+          "2026-12-20": {
+            "rank": 7,
+            "score": 1142,
+            "points": 4
+          },
+          "2026-12-21": {
+            "rank": 6,
+            "score": 1895,
+            "points": 5
+          },
+          "2026-12-22": {
+            "rank": 5,
+            "score": 1231,
+            "points": 6
+          },
+          "2026-12-23": {
+            "rank": 6,
+            "score": 2043,
+            "points": 5
+          },
+          "2026-12-24": {
+            "rank": 4,
+            "score": 1353,
+            "points": 7
+          },
+          "2026-12-25": {
+            "rank": 4,
+            "score": 2029,
+            "points": 7
+          },
+          "2026-12-26": {
+            "rank": 10,
+            "score": 1104,
+            "points": 2
+          }
+        },
+        "total": 213,
+        "totalScore": 48380
       },
       {
         "playerId": "f5b76a1207cd52e580007eb2d7fcc6fa",
@@ -98850,119 +98873,15 @@
             "rank": 8,
             "score": 1830,
             "points": 3
+          },
+          "2026-12-26": {
+            "rank": 8,
+            "score": 1118,
+            "points": 6
           }
         },
-        "total": 203,
-        "totalScore": 44535
-      },
-      {
-        "playerId": "a0055187308a6831e6d914375d961273",
-        "name": "Darisch Rian F. Teñoso",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/38383096-a0055187308a6831e6d914375d961273",
-        "scores": {
-          "2026-12-02": {
-            "rank": 7,
-            "score": 1675,
-            "points": 4
-          },
-          "2026-12-04": {
-            "rank": 5,
-            "score": 1447,
-            "points": 6
-          },
-          "2026-12-05": {
-            "rank": 4,
-            "score": 2326,
-            "points": 14
-          },
-          "2026-12-06": {
-            "rank": 9,
-            "score": 1059,
-            "points": 2
-          },
-          "2026-12-07": {
-            "rank": 10,
-            "score": 1021,
-            "points": 1
-          },
-          "2026-12-08": {
-            "rank": 10,
-            "score": 1722,
-            "points": 1
-          },
-          "2026-12-09": {
-            "rank": 10,
-            "score": 1135,
-            "points": 1
-          },
-          "2026-12-10": {
-            "rank": 9,
-            "score": 4106,
-            "points": 2
-          },
-          "2026-12-12": {
-            "rank": 11,
-            "score": 1302,
-            "points": 0
-          },
-          "2026-12-13": {
-            "rank": 5,
-            "score": 1621,
-            "points": 6
-          },
-          "2026-12-15": {
-            "rank": 10,
-            "score": 1224,
-            "points": 1
-          },
-          "2026-12-16": {
-            "rank": 3,
-            "score": 2347,
-            "points": 11
-          },
-          "2026-12-17": {
-            "rank": 4,
-            "score": 2085,
-            "points": 7
-          },
-          "2026-12-18": {
-            "rank": 9,
-            "score": 3472,
-            "points": 2
-          },
-          "2026-12-19": {
-            "rank": 3,
-            "score": 2850,
-            "points": 22
-          },
-          "2026-12-20": {
-            "rank": 4,
-            "score": 1231,
-            "points": 7
-          },
-          "2026-12-22": {
-            "rank": 9,
-            "score": 1114,
-            "points": 2
-          },
-          "2026-12-23": {
-            "rank": 5,
-            "score": 2072,
-            "points": 6
-          },
-          "2026-12-24": {
-            "rank": 11,
-            "score": 1178,
-            "points": 0
-          },
-          "2026-12-25": {
-            "rank": 3,
-            "score": 2260,
-            "points": 11
-          }
-        },
-        "total": 106,
-        "totalScore": 37247
+        "total": 209,
+        "totalScore": 45653
       },
       {
         "playerId": "98610e86acb0a629da17f0993ec0fd50",
@@ -99093,10 +99012,124 @@
             "rank": 10,
             "score": 1695,
             "points": 1
+          },
+          "2026-12-26": {
+            "rank": 3,
+            "score": 1215,
+            "points": 22
           }
         },
-        "total": 95,
-        "totalScore": 44103
+        "total": 117,
+        "totalScore": 45318
+      },
+      {
+        "playerId": "a0055187308a6831e6d914375d961273",
+        "name": "Darisch Rian F. Teñoso",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/38383096-a0055187308a6831e6d914375d961273",
+        "scores": {
+          "2026-12-02": {
+            "rank": 7,
+            "score": 1675,
+            "points": 4
+          },
+          "2026-12-04": {
+            "rank": 5,
+            "score": 1447,
+            "points": 6
+          },
+          "2026-12-05": {
+            "rank": 4,
+            "score": 2326,
+            "points": 14
+          },
+          "2026-12-06": {
+            "rank": 9,
+            "score": 1059,
+            "points": 2
+          },
+          "2026-12-07": {
+            "rank": 10,
+            "score": 1021,
+            "points": 1
+          },
+          "2026-12-08": {
+            "rank": 10,
+            "score": 1722,
+            "points": 1
+          },
+          "2026-12-09": {
+            "rank": 10,
+            "score": 1135,
+            "points": 1
+          },
+          "2026-12-10": {
+            "rank": 9,
+            "score": 4106,
+            "points": 2
+          },
+          "2026-12-12": {
+            "rank": 11,
+            "score": 1302,
+            "points": 0
+          },
+          "2026-12-13": {
+            "rank": 5,
+            "score": 1621,
+            "points": 6
+          },
+          "2026-12-15": {
+            "rank": 10,
+            "score": 1224,
+            "points": 1
+          },
+          "2026-12-16": {
+            "rank": 3,
+            "score": 2347,
+            "points": 11
+          },
+          "2026-12-17": {
+            "rank": 4,
+            "score": 2085,
+            "points": 7
+          },
+          "2026-12-18": {
+            "rank": 9,
+            "score": 3472,
+            "points": 2
+          },
+          "2026-12-19": {
+            "rank": 3,
+            "score": 2850,
+            "points": 22
+          },
+          "2026-12-20": {
+            "rank": 4,
+            "score": 1231,
+            "points": 7
+          },
+          "2026-12-22": {
+            "rank": 9,
+            "score": 1114,
+            "points": 2
+          },
+          "2026-12-23": {
+            "rank": 5,
+            "score": 2072,
+            "points": 6
+          },
+          "2026-12-24": {
+            "rank": 11,
+            "score": 1178,
+            "points": 0
+          },
+          "2026-12-25": {
+            "rank": 3,
+            "score": 2260,
+            "points": 11
+          }
+        },
+        "total": 106,
+        "totalScore": 37247
       },
       {
         "playerId": "2923a7c3990777f6e12bacee960e1d72",
@@ -99227,129 +99260,15 @@
             "rank": 7,
             "score": 1880,
             "points": 4
+          },
+          "2026-12-26": {
+            "rank": 7,
+            "score": 1121,
+            "points": 8
           }
         },
-        "total": 82,
-        "totalScore": 42602
-      },
-      {
-        "playerId": "676c8b8d1048a9b6f7dbb24b8c80b30c",
-        "name": "Goh Chen Kiat",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19880174-676c8b8d1048a9b6f7dbb24b8c80b30c",
-        "scores": {
-          "2026-12-01": {
-            "rank": 10,
-            "score": 1870,
-            "points": 1
-          },
-          "2026-12-02": {
-            "rank": 10,
-            "score": 1498,
-            "points": 1
-          },
-          "2026-12-03": {
-            "rank": 9,
-            "score": 2199,
-            "points": 2
-          },
-          "2026-12-04": {
-            "rank": 14,
-            "score": 1255,
-            "points": 0
-          },
-          "2026-12-05": {
-            "rank": 12,
-            "score": 1847,
-            "points": 0
-          },
-          "2026-12-07": {
-            "rank": 6,
-            "score": 1081,
-            "points": 5
-          },
-          "2026-12-08": {
-            "rank": 5,
-            "score": 1881,
-            "points": 6
-          },
-          "2026-12-09": {
-            "rank": 1,
-            "score": 1332,
-            "points": 19
-          },
-          "2026-12-10": {
-            "rank": 8,
-            "score": 4192,
-            "points": 3
-          },
-          "2026-12-11": {
-            "rank": 10,
-            "score": 1359,
-            "points": 1
-          },
-          "2026-12-12": {
-            "rank": 10,
-            "score": 1317,
-            "points": 2
-          },
-          "2026-12-14": {
-            "rank": 10,
-            "score": 872,
-            "points": 1
-          },
-          "2026-12-15": {
-            "rank": 5,
-            "score": 1373,
-            "points": 6
-          },
-          "2026-12-16": {
-            "rank": 9,
-            "score": 2094,
-            "points": 2
-          },
-          "2026-12-17": {
-            "rank": 9,
-            "score": 1850,
-            "points": 2
-          },
-          "2026-12-18": {
-            "rank": 5,
-            "score": 3860,
-            "points": 6
-          },
-          "2026-12-20": {
-            "rank": 12,
-            "score": 963,
-            "points": 0
-          },
-          "2026-12-21": {
-            "rank": 8,
-            "score": 1849,
-            "points": 3
-          },
-          "2026-12-22": {
-            "rank": 8,
-            "score": 1155,
-            "points": 3
-          },
-          "2026-12-23": {
-            "rank": 10,
-            "score": 1938,
-            "points": 1
-          },
-          "2026-12-24": {
-            "rank": 10,
-            "score": 1191,
-            "points": 1
-          },
-          "2026-12-25": {
-            "rank": 18,
-            "score": 1420,
-            "points": 0
-          }
-        },
-        "total": 65,
-        "totalScore": 38396
+        "total": 90,
+        "totalScore": 43723
       },
       {
         "playerId": "0f7455b7ea9925a9a50a2fa90060756d",
@@ -99470,10 +99389,15 @@
             "rank": 5,
             "score": 2016,
             "points": 6
+          },
+          "2026-12-26": {
+            "rank": 5,
+            "score": 1163,
+            "points": 12
           }
         },
-        "total": 59,
-        "totalScore": 40821
+        "total": 71,
+        "totalScore": 41984
       },
       {
         "playerId": "c8e2e46a7e6e8394b1aa20ef5aef061a",
@@ -99604,10 +99528,139 @@
             "rank": 12,
             "score": 1656,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 6,
+            "score": 1159,
+            "points": 10
           }
         },
-        "total": 58,
-        "totalScore": 42939
+        "total": 68,
+        "totalScore": 44098
+      },
+      {
+        "playerId": "676c8b8d1048a9b6f7dbb24b8c80b30c",
+        "name": "Goh Chen Kiat",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19880174-676c8b8d1048a9b6f7dbb24b8c80b30c",
+        "scores": {
+          "2026-12-01": {
+            "rank": 10,
+            "score": 1870,
+            "points": 1
+          },
+          "2026-12-02": {
+            "rank": 10,
+            "score": 1498,
+            "points": 1
+          },
+          "2026-12-03": {
+            "rank": 9,
+            "score": 2199,
+            "points": 2
+          },
+          "2026-12-04": {
+            "rank": 14,
+            "score": 1255,
+            "points": 0
+          },
+          "2026-12-05": {
+            "rank": 12,
+            "score": 1847,
+            "points": 0
+          },
+          "2026-12-07": {
+            "rank": 6,
+            "score": 1081,
+            "points": 5
+          },
+          "2026-12-08": {
+            "rank": 5,
+            "score": 1881,
+            "points": 6
+          },
+          "2026-12-09": {
+            "rank": 1,
+            "score": 1332,
+            "points": 19
+          },
+          "2026-12-10": {
+            "rank": 8,
+            "score": 4192,
+            "points": 3
+          },
+          "2026-12-11": {
+            "rank": 10,
+            "score": 1359,
+            "points": 1
+          },
+          "2026-12-12": {
+            "rank": 10,
+            "score": 1317,
+            "points": 2
+          },
+          "2026-12-14": {
+            "rank": 10,
+            "score": 872,
+            "points": 1
+          },
+          "2026-12-15": {
+            "rank": 5,
+            "score": 1373,
+            "points": 6
+          },
+          "2026-12-16": {
+            "rank": 9,
+            "score": 2094,
+            "points": 2
+          },
+          "2026-12-17": {
+            "rank": 9,
+            "score": 1850,
+            "points": 2
+          },
+          "2026-12-18": {
+            "rank": 5,
+            "score": 3860,
+            "points": 6
+          },
+          "2026-12-20": {
+            "rank": 12,
+            "score": 963,
+            "points": 0
+          },
+          "2026-12-21": {
+            "rank": 8,
+            "score": 1849,
+            "points": 3
+          },
+          "2026-12-22": {
+            "rank": 8,
+            "score": 1155,
+            "points": 3
+          },
+          "2026-12-23": {
+            "rank": 10,
+            "score": 1938,
+            "points": 1
+          },
+          "2026-12-24": {
+            "rank": 10,
+            "score": 1191,
+            "points": 1
+          },
+          "2026-12-25": {
+            "rank": 18,
+            "score": 1420,
+            "points": 0
+          },
+          "2026-12-26": {
+            "rank": 14,
+            "score": 1043,
+            "points": 0
+          }
+        },
+        "total": 65,
+        "totalScore": 39439
       },
       {
         "playerId": "0bcd00972615fab8942206546aff4662",
@@ -99738,10 +99791,15 @@
             "rank": 6,
             "score": 1910,
             "points": 5
+          },
+          "2026-12-26": {
+            "rank": 12,
+            "score": 1056,
+            "points": 0
           }
         },
         "total": 57,
-        "totalScore": 41796
+        "totalScore": 42852
       },
       {
         "playerId": "4c4b0872dc5e9964b8715ff68a609854",
@@ -99862,10 +99920,15 @@
             "rank": 14,
             "score": 1580,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 18,
+            "score": 935,
+            "points": 0
           }
         },
         "total": 22,
-        "totalScore": 37297
+        "totalScore": 38232
       },
       {
         "playerId": "d247b8ebeefb0f030bcd0bc582720e9c",
@@ -99996,10 +100059,15 @@
             "rank": 34,
             "score": 1103,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 21,
+            "score": 902,
+            "points": 0
           }
         },
         "total": 20,
-        "totalScore": 38837
+        "totalScore": 39739
       },
       {
         "playerId": "6db5d348a7fe7079e871fd8af0c91347",
@@ -100099,50 +100167,6 @@
         },
         "total": 14,
         "totalScore": 27061
-      },
-      {
-        "playerId": "b416520fda122ab8c993ee1b3a233c89",
-        "name": "Iordye Ushe Uba",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/37387316-b416520fda122ab8c993ee1b3a233c89",
-        "scores": {
-          "2026-12-03": {
-            "rank": 8,
-            "score": 2291,
-            "points": 3
-          },
-          "2026-12-04": {
-            "rank": 11,
-            "score": 1288,
-            "points": 0
-          },
-          "2026-12-05": {
-            "rank": 18,
-            "score": 1712,
-            "points": 0
-          },
-          "2026-12-12": {
-            "rank": 15,
-            "score": 1204,
-            "points": 0
-          },
-          "2026-12-13": {
-            "rank": 7,
-            "score": 1610,
-            "points": 4
-          },
-          "2026-12-24": {
-            "rank": 12,
-            "score": 1176,
-            "points": 0
-          },
-          "2026-12-25": {
-            "rank": 16,
-            "score": 1480,
-            "points": 0
-          }
-        },
-        "total": 7,
-        "totalScore": 10761
       },
       {
         "playerId": "82d7d89cdfdc4bd0f359b894e998cf98",
@@ -100273,10 +100297,64 @@
             "rank": 13,
             "score": 1651,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 9,
+            "score": 1114,
+            "points": 4
           }
         },
-        "total": 6,
-        "totalScore": 36086
+        "total": 10,
+        "totalScore": 37200
+      },
+      {
+        "playerId": "b416520fda122ab8c993ee1b3a233c89",
+        "name": "Iordye Ushe Uba",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/37387316-b416520fda122ab8c993ee1b3a233c89",
+        "scores": {
+          "2026-12-03": {
+            "rank": 8,
+            "score": 2291,
+            "points": 3
+          },
+          "2026-12-04": {
+            "rank": 11,
+            "score": 1288,
+            "points": 0
+          },
+          "2026-12-05": {
+            "rank": 18,
+            "score": 1712,
+            "points": 0
+          },
+          "2026-12-12": {
+            "rank": 15,
+            "score": 1204,
+            "points": 0
+          },
+          "2026-12-13": {
+            "rank": 7,
+            "score": 1610,
+            "points": 4
+          },
+          "2026-12-24": {
+            "rank": 12,
+            "score": 1176,
+            "points": 0
+          },
+          "2026-12-25": {
+            "rank": 16,
+            "score": 1480,
+            "points": 0
+          },
+          "2026-12-26": {
+            "rank": 17,
+            "score": 976,
+            "points": 0
+          }
+        },
+        "total": 7,
+        "totalScore": 11737
       },
       {
         "playerId": "630645abeeda490b1745d81ca6fa7850",
@@ -100397,10 +100475,15 @@
             "rank": 11,
             "score": 1674,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 20,
+            "score": 907,
+            "points": 0
           }
         },
         "total": 6,
-        "totalScore": 34955
+        "totalScore": 35862
       },
       {
         "playerId": "dfec62ed27ec3e559347ee123c0c7a5a",
@@ -100441,10 +100524,15 @@
             "rank": 17,
             "score": 1447,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 11,
+            "score": 1077,
+            "points": 0
           }
         },
         "total": 3,
-        "totalScore": 11315
+        "totalScore": 12392
       },
       {
         "playerId": "fa4f087878c6b4623e74821656f628c5",
@@ -100565,10 +100653,15 @@
             "rank": 15,
             "score": 1490,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 13,
+            "score": 1053,
+            "points": 0
           }
         },
         "total": 2,
-        "totalScore": 32493
+        "totalScore": 33546
       },
       {
         "playerId": "5c503177549b22f55503ea69a5c77908",
@@ -100699,10 +100792,15 @@
             "rank": 24,
             "score": 1290,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 24,
+            "score": 882,
+            "points": 0
           }
         },
         "total": 1,
-        "totalScore": 34945
+        "totalScore": 35827
       },
       {
         "playerId": "c2e13ee4a1e81c34023a97599eff2e70",
@@ -100823,10 +100921,15 @@
             "rank": 25,
             "score": 1288,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 30,
+            "score": 708,
+            "points": 0
           }
         },
         "total": 1,
-        "totalScore": 28481
+        "totalScore": 29189
       },
       {
         "playerId": "5df0880cd272cf42f773100b2182e09e",
@@ -100947,10 +101050,15 @@
             "rank": 19,
             "score": 1390,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 23,
+            "score": 887,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 33458
+        "totalScore": 34345
       },
       {
         "playerId": "800eca46a100354927f4d80b577a8f0e",
@@ -101081,10 +101189,15 @@
             "rank": 20,
             "score": 1374,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 19,
+            "score": 911,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 33276
+        "totalScore": 34187
       },
       {
         "playerId": "e5d324b4eca1b03fc70c44746de537a7",
@@ -101215,10 +101328,15 @@
             "rank": 23,
             "score": 1307,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 25,
+            "score": 881,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 32789
+        "totalScore": 33670
       },
       {
         "playerId": "801b2f89bbbc2722fc9a1c772736caee",
@@ -101344,10 +101462,15 @@
             "rank": 29,
             "score": 1249,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 15,
+            "score": 984,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 31936
+        "totalScore": 32920
       },
       {
         "playerId": "824f5426a0957ecb26741b1c7a713662",
@@ -101473,10 +101596,15 @@
             "rank": 27,
             "score": 1255,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 22,
+            "score": 888,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 30011
+        "totalScore": 30899
       },
       {
         "playerId": "6c7c3649b1dbfe3c89438b138986d789",
@@ -101602,10 +101730,15 @@
             "rank": 26,
             "score": 1276,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 23,
+            "score": 887,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 28638
+        "totalScore": 29525
       },
       {
         "playerId": "e455e647ad1de9774a8d728de7dd8c2c",
@@ -101726,10 +101859,15 @@
             "rank": 35,
             "score": 1087,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 34,
+            "score": 646,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 27315
+        "totalScore": 27961
       },
       {
         "playerId": "72fa75a07f88a9fd77ee2af82e33efd3",
@@ -101850,10 +101988,15 @@
             "rank": 32,
             "score": 1160,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 29,
+            "score": 712,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 26725
+        "totalScore": 27437
       },
       {
         "playerId": "91c00e853e43dadbd6a5fedf16181d7c",
@@ -101984,10 +102127,15 @@
             "rank": 33,
             "score": 1146,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 31,
+            "score": 697,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 25967
+        "totalScore": 26664
       },
       {
         "playerId": "eb5e54a7a10dd032d4ade0133fe8d161",
@@ -102113,10 +102261,15 @@
             "rank": 36,
             "score": 1007,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 26,
+            "score": 868,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 24920
+        "totalScore": 25788
       },
       {
         "playerId": "ad341a634a459477df078eb245f948e6",
@@ -102623,10 +102776,15 @@
             "rank": 38,
             "score": 756,
             "points": 0
+          },
+          "2026-12-26": {
+            "rank": 28,
+            "score": 765,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 20122
+        "totalScore": 20887
       },
       {
         "playerId": "6c1dcb42648b016f4ebb87a627757cc2",
@@ -102723,6 +102881,90 @@
         "totalScore": 17287
       },
       {
+        "playerId": "b0a560a0d1c794ed435fa0eb72e4c085",
+        "name": "Frank Stumbo",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20210115-b0a560a0d1c794ed435fa0eb72e4c085",
+        "scores": {
+          "2026-12-01": {
+            "rank": 37,
+            "score": 1110,
+            "points": 0
+          },
+          "2026-12-03": {
+            "rank": 43,
+            "score": 1086,
+            "points": 0
+          },
+          "2026-12-05": {
+            "rank": 34,
+            "score": 1067,
+            "points": 0
+          },
+          "2026-12-06": {
+            "rank": 37,
+            "score": 673,
+            "points": 0
+          },
+          "2026-12-11": {
+            "rank": 30,
+            "score": 912,
+            "points": 0
+          },
+          "2026-12-14": {
+            "rank": 37,
+            "score": 544,
+            "points": 0
+          },
+          "2026-12-15": {
+            "rank": 30,
+            "score": 851,
+            "points": 0
+          },
+          "2026-12-16": {
+            "rank": 32,
+            "score": 1239,
+            "points": 0
+          },
+          "2026-12-17": {
+            "rank": 36,
+            "score": 1031,
+            "points": 0
+          },
+          "2026-12-18": {
+            "rank": 31,
+            "score": 2135,
+            "points": 0
+          },
+          "2026-12-19": {
+            "rank": 28,
+            "score": 1635,
+            "points": 0
+          },
+          "2026-12-20": {
+            "rank": 31,
+            "score": 678,
+            "points": 0
+          },
+          "2026-12-21": {
+            "rank": 30,
+            "score": 1220,
+            "points": 0
+          },
+          "2026-12-22": {
+            "rank": 35,
+            "score": 627,
+            "points": 0
+          },
+          "2026-12-26": {
+            "rank": 33,
+            "score": 663,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 15471
+      },
+      {
         "playerId": "843ca47f9f168a482c5343e06acdbcc5",
         "name": "Anthony Rutter",
         "avatar": "https://storage.googleapis.com/wbuserimages/prod/48086691-843ca47f9f168a482c5343e06acdbcc5",
@@ -102802,85 +103044,6 @@
         "totalScore": 14905
       },
       {
-        "playerId": "b0a560a0d1c794ed435fa0eb72e4c085",
-        "name": "Frank Stumbo",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20210115-b0a560a0d1c794ed435fa0eb72e4c085",
-        "scores": {
-          "2026-12-01": {
-            "rank": 37,
-            "score": 1110,
-            "points": 0
-          },
-          "2026-12-03": {
-            "rank": 43,
-            "score": 1086,
-            "points": 0
-          },
-          "2026-12-05": {
-            "rank": 34,
-            "score": 1067,
-            "points": 0
-          },
-          "2026-12-06": {
-            "rank": 37,
-            "score": 673,
-            "points": 0
-          },
-          "2026-12-11": {
-            "rank": 30,
-            "score": 912,
-            "points": 0
-          },
-          "2026-12-14": {
-            "rank": 37,
-            "score": 544,
-            "points": 0
-          },
-          "2026-12-15": {
-            "rank": 30,
-            "score": 851,
-            "points": 0
-          },
-          "2026-12-16": {
-            "rank": 32,
-            "score": 1239,
-            "points": 0
-          },
-          "2026-12-17": {
-            "rank": 36,
-            "score": 1031,
-            "points": 0
-          },
-          "2026-12-18": {
-            "rank": 31,
-            "score": 2135,
-            "points": 0
-          },
-          "2026-12-19": {
-            "rank": 28,
-            "score": 1635,
-            "points": 0
-          },
-          "2026-12-20": {
-            "rank": 31,
-            "score": 678,
-            "points": 0
-          },
-          "2026-12-21": {
-            "rank": 30,
-            "score": 1220,
-            "points": 0
-          },
-          "2026-12-22": {
-            "rank": 35,
-            "score": 627,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 14808
-      },
-      {
         "playerId": "647e8c20fea4d1577b88d3316f85c5a0",
         "name": "Dan Swanek",
         "avatar": "https://storage.googleapis.com/wbuserimages/prod/19134989-647e8c20fea4d1577b88d3316f85c5a0",
@@ -102953,6 +103116,65 @@
         },
         "total": 0,
         "totalScore": 11422
+      },
+      {
+        "playerId": "06dfa07d84f31fcdf22dc81349113e5f",
+        "name": "Kelschya V. Brice",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/53364807-06dfa07d84f31fcdf22dc81349113e5f",
+        "scores": {
+          "2026-12-12": {
+            "rank": 27,
+            "score": 877,
+            "points": 0
+          },
+          "2026-12-14": {
+            "rank": 30,
+            "score": 675,
+            "points": 0
+          },
+          "2026-12-15": {
+            "rank": 29,
+            "score": 860,
+            "points": 0
+          },
+          "2026-12-16": {
+            "rank": 31,
+            "score": 1265,
+            "points": 0
+          },
+          "2026-12-19": {
+            "rank": 29,
+            "score": 1569,
+            "points": 0
+          },
+          "2026-12-21": {
+            "rank": 30,
+            "score": 1220,
+            "points": 0
+          },
+          "2026-12-22": {
+            "rank": 32,
+            "score": 717,
+            "points": 0
+          },
+          "2026-12-24": {
+            "rank": 32,
+            "score": 797,
+            "points": 0
+          },
+          "2026-12-25": {
+            "rank": 30,
+            "score": 1175,
+            "points": 0
+          },
+          "2026-12-26": {
+            "rank": 35,
+            "score": 640,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 9795
       },
       {
         "playerId": "18422e7b12955f7ea7ee508c946d0668",
@@ -103039,58 +103261,63 @@
         "totalScore": 9562
       },
       {
-        "playerId": "06dfa07d84f31fcdf22dc81349113e5f",
-        "name": "Kelschya V. Brice",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/53364807-06dfa07d84f31fcdf22dc81349113e5f",
+        "playerId": "5d8dc7a4eb1cbd9cd99ec2fd8c57f759",
+        "name": "Michael Chaney",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/55096107-5d8dc7a4eb1cbd9cd99ec2fd8c57f759",
         "scores": {
-          "2026-12-12": {
-            "rank": 27,
-            "score": 877,
+          "2026-12-04": {
+            "rank": 34,
+            "score": 857,
+            "points": 0
+          },
+          "2026-12-13": {
+            "rank": 39,
+            "score": 713,
             "points": 0
           },
           "2026-12-14": {
-            "rank": 30,
-            "score": 675,
-            "points": 0
-          },
-          "2026-12-15": {
-            "rank": 29,
-            "score": 860,
+            "rank": 38,
+            "score": 535,
             "points": 0
           },
           "2026-12-16": {
-            "rank": 31,
-            "score": 1265,
+            "rank": 37,
+            "score": 856,
+            "points": 0
+          },
+          "2026-12-18": {
+            "rank": 35,
+            "score": 1898,
             "points": 0
           },
           "2026-12-19": {
-            "rank": 29,
-            "score": 1569,
+            "rank": 32,
+            "score": 1391,
+            "points": 0
+          },
+          "2026-12-20": {
+            "rank": 35,
+            "score": 645,
             "points": 0
           },
           "2026-12-21": {
-            "rank": 30,
-            "score": 1220,
-            "points": 0
-          },
-          "2026-12-22": {
-            "rank": 32,
-            "score": 717,
-            "points": 0
-          },
-          "2026-12-24": {
-            "rank": 32,
-            "score": 797,
+            "rank": 34,
+            "score": 1102,
             "points": 0
           },
           "2026-12-25": {
-            "rank": 30,
-            "score": 1175,
+            "rank": 37,
+            "score": 882,
+            "points": 0
+          },
+          "2026-12-26": {
+            "rank": 32,
+            "score": 665,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 9155
+        "totalScore": 9544
       },
       {
         "playerId": "edc4cd3d70a7aa2b117f386b8b30aa1c",
@@ -103196,58 +103423,48 @@
         "totalScore": 8957
       },
       {
-        "playerId": "5d8dc7a4eb1cbd9cd99ec2fd8c57f759",
-        "name": "Michael Chaney",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/55096107-5d8dc7a4eb1cbd9cd99ec2fd8c57f759",
+        "playerId": "092d0a8a0d1176ae891def5606e993c1",
+        "name": "Stephen Adei",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19942300-092d0a8a0d1176ae891def5606e993c1",
         "scores": {
-          "2026-12-04": {
-            "rank": 34,
-            "score": 857,
+          "2026-12-03": {
+            "rank": 29,
+            "score": 1423,
+            "points": 0
+          },
+          "2026-12-06": {
+            "rank": 39,
+            "score": 668,
+            "points": 0
+          },
+          "2026-12-10": {
+            "rank": 37,
+            "score": 2218,
             "points": 0
           },
           "2026-12-13": {
-            "rank": 39,
-            "score": 713,
-            "points": 0
-          },
-          "2026-12-14": {
-            "rank": 38,
-            "score": 535,
-            "points": 0
-          },
-          "2026-12-16": {
-            "rank": 37,
-            "score": 856,
+            "rank": 35,
+            "score": 883,
             "points": 0
           },
           "2026-12-18": {
-            "rank": 35,
-            "score": 1898,
+            "rank": 33,
+            "score": 2057,
             "points": 0
           },
-          "2026-12-19": {
-            "rank": 32,
-            "score": 1391,
+          "2026-12-24": {
+            "rank": 36,
+            "score": 748,
             "points": 0
           },
-          "2026-12-20": {
-            "rank": 35,
-            "score": 645,
-            "points": 0
-          },
-          "2026-12-21": {
-            "rank": 34,
-            "score": 1102,
-            "points": 0
-          },
-          "2026-12-25": {
-            "rank": 37,
-            "score": 882,
+          "2026-12-26": {
+            "rank": 27,
+            "score": 774,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 8879
+        "totalScore": 8771
       },
       {
         "playerId": "c2fb2c86593c815948595ed295b441e0",
@@ -103297,45 +103514,6 @@
         },
         "total": 0,
         "totalScore": 8447
-      },
-      {
-        "playerId": "092d0a8a0d1176ae891def5606e993c1",
-        "name": "Stephen Adei",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19942300-092d0a8a0d1176ae891def5606e993c1",
-        "scores": {
-          "2026-12-03": {
-            "rank": 29,
-            "score": 1423,
-            "points": 0
-          },
-          "2026-12-06": {
-            "rank": 39,
-            "score": 668,
-            "points": 0
-          },
-          "2026-12-10": {
-            "rank": 37,
-            "score": 2218,
-            "points": 0
-          },
-          "2026-12-13": {
-            "rank": 35,
-            "score": 883,
-            "points": 0
-          },
-          "2026-12-18": {
-            "rank": 33,
-            "score": 2057,
-            "points": 0
-          },
-          "2026-12-24": {
-            "rank": 36,
-            "score": 748,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 7997
       },
       {
         "playerId": "b0f6d84ebda898825703576571519899",
