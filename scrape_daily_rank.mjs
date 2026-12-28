@@ -1,5 +1,6 @@
+import { nextCard, enterLeaderboard, openRankingSession } from './ranking_workflow.mjs';
+import { pathToFileURL } from 'node:url';
 // scrape_wordblitz_auto.mjs
-import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
@@ -142,7 +143,7 @@ async function readDailyCardMetadata(card) {
       '',
     );
     const relativeTime = clean(
-      el.querySelector('.cell-time .time-since')?.textContent ?? '',
+      el.querySelector('.cell-time .time-since')?.textContent ?? el.querySelector('.cell-time')?.textContent ?? '',
     );
     return { title, relativeTime };
   });
@@ -220,7 +221,7 @@ async function dismissJoinRewardPopup(frame, timeout = 10000) {
   return true;
 }
 
-async function runForStorage(storage_path) {
+export async function runForStorage(storage_path, { session = null, phase = 'closed' } = {}) {
   const STORAGE = path.resolve(storage_path);
   const CSV = path.resolve('./daily_scores.csv');
   const PLAYER_RENAME_ID = SELF_PLAYER_ID;
@@ -632,161 +633,73 @@ async function runForStorage(storage_path) {
     return 'unknown';
   }
 
-  const browser = await chromium.launch({ headless: false });
-  const context = await browser.newContext({ storageState: STORAGE });
-  const page = await context.newPage();
-
-  page.on('console', (message) => {
-    const text = message.text();
-    if (
-      message.type() === 'warning' &&
-      text.includes('was preloaded using link preload')
-    ) {
-      return;
-    }
-    console.log(`[browser:${message.type()}] ${text}`);
-  });
-
-page.on('pageerror', (error) => {
-  console.error('[pageerror]', error.message);
-});
-
-page.on('requestfailed', (request) => {
-    const requestUrl = request.url();
-    if (
-      requestUrl.includes('google.com/measurement/conversion') ||
-      requestUrl.includes('google.com.tw/ads/ga-audiences') ||
-      requestUrl.includes('analytics.google.com/g/collect')
-    ) {
-      return;
-    }
-  console.error('[requestfailed]', request.url(), request.failure()?.errorText);
-});
-
-page.on('response', (response) => {
-    const responseUrl = response.url();
-    if (
-      responseUrl.includes('wordblitz-api') &&
-      !responseUrl.includes('/user/online')
-    ) {
-      console.log('[api]', response.status(), responseUrl);
-      response.json()
-        .then(payload => indexApiPlayers(payload))
-        .catch(() => {});
-  }
-});
-
-  console.log('🚀 開啟 Word Blitz 主畫面…');
-  await page.goto(FB_APP_PLAY_URL, { waitUntil: 'domcontentloaded', timeout: 120000 });
-
-  // 等待幾秒確保畫面穩定並偵測推播通知要求的 overlay
-  await page.waitForTimeout(5000);
-  const notifyBtn = page.locator('div[role="alertdialog"][aria-label="推播通知要求"] button:has-text("關閉")');
-  if (await notifyBtn.isVisible()) {
-    await notifyBtn.click();
-    console.log('✨ 已自動關閉推播通知要求。');
-    await page.waitForTimeout(1000);
-  }
-
-  const iframeHandle = await page.waitForSelector('iframe#games_iframe_web', { timeout: 60000 });
-  let frame = await attachToGameFrame(await iframeHandle.contentFrame());
-  await dismissJoinRewardPopup(frame);
-
-  // 等待主畫面載入
-  console.log('⏳ 等待 Daily Game 區塊載入…');
+  let { browser, page, frame } = session || await openRankingSession(STORAGE);
+  const onResponse = response => {
+    if (response.url().includes('wordblitz-api') && !response.url().includes('/user/online'))
+      response.json().then(payload => indexApiPlayers(payload)).catch(() => {});
+  };
+  page.on('response', onResponse);
   try {
-    await frame.waitForSelector('.cell-daily', { timeout: 90000 });
-  } catch (error) {
-    await writeDailyDebugArtifacts(page, frame, storage_path);
-    await browser.close();
-    throw error;
-  }
-  console.log('✅ 主畫面載入完成。');
+    await frame.waitForSelector('.cell-daily, .cell-event', { timeout: 90000 });
+    const seen = new Set();
+    while (true) {
+      const selected = await nextCard(frame, '.cell-daily', phase, seen, readDailyCardMetadata);
+      if (!selected) break;
+      const { card, metadata } = selected;
+      console.log('Processing daily', phase, metadata);
+      await card.scrollIntoViewIfNeeded();
+      await card.click();
+      await enterLeaderboard(frame);
+      const dailyDate = await detectDailyDate(frame);
+      if (dailyDate === 'unknown') throw new Error('Cannot determine daily leaderboard date.');
+      console.log(`📆 當前 Daily 日期：${dailyDate}`);
 
-  // 取得所有 Daily cards（通常是 5–6 個）
-  const dailyCards = await frame.$$('.cell-daily');
-  console.log(`📅 偵測到 ${dailyCards.length} 個 Daily Game。`);
+      const data = await extractLeaderboard(frame);
+      // add Kitniti's score on Jan 3rd manually
+      if (dailyDate === '2026-01-03') {
+        data.push({
+          rank: '',
+          name: 'Kitniti',
+          points: 1847,
+          playerId: 'f33247461c13011c6c8465f7aed94ddc',
+          avatar: 'https://storage.googleapis.com/wbuserimages/prod/24453968-f33247461c13011c6c8465f7aed94ddc',
+        });
+        console.log('➕ 已手動加入 Kitniti 的分數。');
+      }
 
-  for (let i = 0; i < dailyCards.length; i++) {
-    console.log(`\n▶️ 正在處理第 ${i + 1}/${dailyCards.length} 個 Daily…`);
-    const card = dailyCards[i];
+      console.table(data.slice(0, 5));
+      await ensureCsvHeader();
+      await appendCsv(data, dailyDate);
 
-    const metadata = await readDailyCardMetadata(card).catch(() => null);
-    if (!metadata || !isDailyClosed(metadata)) {
-      console.log(
-        `Skipping open daily ${i + 1}/${dailyCards.length}: ${metadata?.title || 'Unknown'
-        } (${metadata?.relativeTime || 'unknown'})`,
-      );
-      continue;
-    }
-
-    await card.scrollIntoViewIfNeeded().catch(() => { });
-    await card.click().catch(() => console.warn('⚠️ 點擊 Daily 失敗，嘗試繼續。'));
-
-    // 點擊 All arenas（若有）
-    const allArenasBtn = await frame.$(
-      '.btn:has-text("All players"), .btn:has-text("All arenas")',
-    );
-    if (allArenasBtn) {
-      console.log('🎮 點擊 All arenas...');
-      await allArenasBtn.click().catch(() => console.warn('⚠️ 點擊 All arenas 失敗'));
-      await frame.waitForTimeout(3000);
-    }
-
-    // 等排行榜載入
-    await frame.waitForSelector('.rank-list-item', { timeout: 60000 });
-    await frame.waitForTimeout(1000);
-
-    const dailyDate = await detectDailyDate(frame);
-    console.log(`📆 當前 Daily 日期：${dailyDate}`);
-
-    const data = await extractLeaderboard(frame);
-    // add Kitniti's score on Jan 3rd manually
-    if (dailyDate === '2026-01-03') {
-      data.push({
-        rank: '',
-        name: 'Kitniti',
-        points: 1847,
-        playerId: 'f33247461c13011c6c8465f7aed94ddc',
-        avatar: 'https://storage.googleapis.com/wbuserimages/prod/24453968-f33247461c13011c6c8465f7aed94ddc',
-      });
-      console.log('➕ 已手動加入 Kitniti 的分數。');
-    }
-
-    console.table(data.slice(0, 5));
-    await ensureCsvHeader();
-    await appendCsv(data, dailyDate);
-
-    // 回前頁
-    await frame.waitForTimeout(1500);
-    const backBtn = await frame.$('.icon-back');
-    if (backBtn) {
-      console.log('↩️ 返回主畫面…');
-      await backBtn.click();
-      await frame.waitForSelector('.cell-daily', { timeout: 60000 });
+      // 回前頁
       await frame.waitForTimeout(1500);
-    } else {
-      console.warn('⚠️ 找不到返回按鈕，嘗試刷新 Daily 列表');
-      await page.reload({ waitUntil: 'domcontentloaded' });
-      const newIframe = await page.waitForSelector('iframe#games_iframe_web', { timeout: 60000 });
-      frame = await attachToGameFrame(await newIframe.contentFrame());
-      await dismissJoinRewardPopup(frame);
-      await frame.waitForSelector('.cell-daily', { timeout: 60000 });
+      const backBtn = await frame.$('.icon-back');
+      if (backBtn) {
+        console.log('↩️ 返回主畫面…');
+        await backBtn.click();
+        await frame.waitForSelector('.cell-daily, .cell-event', { timeout: 60000 });
+        await frame.waitForTimeout(1500);
+      } else {
+        console.warn('⚠️ 找不到返回按鈕，嘗試刷新 Daily 列表');
+        await page.reload({ waitUntil: 'domcontentloaded' });
+        const newIframe = await page.waitForSelector('iframe#games_iframe_web', { timeout: 60000 });
+        frame = await attachToGameFrame(await newIframe.contentFrame());
+        await dismissJoinRewardPopup(frame);
+        await frame.waitForSelector('.cell-daily', { timeout: 60000 });
+      }
     }
+    console.log('🎉 所有 Daily Game 已處理完畢！');
+  } finally {
+    page.off('response', onResponse);
+    if (session) session.frame = frame;
+    else await browser.close();
   }
-  console.log('🎉 所有 Daily Game 已處理完畢！');
-  await browser.close();
 }
 
-; (async () => {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   for (const storagePath of storage_paths) {
     try {
-      await runForStorage(storagePath);
-    } catch (err) {
-      console.error(`Failed for ${storagePath}:`, err);
-    }
+      for (const phase of ['closed', 'results']) await runForStorage(storagePath, { phase });
+    } catch (error) { console.error(error); process.exitCode = 1; break; }
   }
-})().catch((err) => {
-  console.error(err);
-  process.exitCode = 1;
-});
+}

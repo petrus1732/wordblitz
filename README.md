@@ -80,6 +80,22 @@ Each saved entry includes:
 
 ---
 
+### `scrape_rankings.mjs` (daily and event rankings together)
+
+Run `node scrape_rankings.mjs` with `storage_state.json` and `storage_state2.json` available.
+It reuses one browser session per account and saves daily rankings to `daily_scores.csv`
+and event rankings to `event_rankings.json`.
+
+The workflow completes closed daily and event cards for both accounts before opening
+any card whose `.cell-time` says `Results`. For those cards it clicks each
+`Tap to continue` reward screen until the leaderboard appears, then selects All Players.
+Cards are reacquired after returning to the lobby, and ongoing games are skipped.
+A failure stops the workflow so it cannot proceed to reward collection after an unsuccessful
+closed-game capture. Each captured leaderboard is saved before opening the next card.
+
+The individual daily and event commands remain available. Use the combined command
+to enforce the ordering across both kinds of games.
+
 ### `scrape_daily_rank.mjs`
 
 Scrapes the daily leaderboards into `daily_scores.csv`.

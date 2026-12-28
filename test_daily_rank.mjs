@@ -8,7 +8,7 @@ const header = 'dailyDate,rank,playerId,name,points,avatarUrl\n';
 const source = await fs.readFile(new URL('./scrape_daily_rank.mjs', import.meta.url), 'utf8');
 // Exercise the scraper's real CSV merger without starting a browser or using account credentials.
 const mergerSource = source.slice(0, source.indexOf('  async function extractLeaderboard(frame)'))
-  .replace(/^import .*;\r?\n/gm, '') + '\nreturn { appendCsv };\n}\nreturn runForStorage(storagePath);';
+  .replace(/^import .*;\r?\n/gm, '').replace('export async function', 'async function') + '\nreturn { appendCsv };\n}\nreturn runForStorage(storagePath);';
 const makeMerger = new (Object.getPrototypeOf(async function () {}).constructor)(
   'fs', 'path', 'console', 'storagePath', mergerSource,
 );

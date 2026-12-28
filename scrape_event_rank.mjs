@@ -1,4 +1,5 @@
-import { chromium } from 'playwright';
+import { nextCard, enterLeaderboard, openRankingSession, optionalText } from './ranking_workflow.mjs';
+import { pathToFileURL } from 'node:url';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
@@ -73,8 +74,7 @@ function parseCsvTable(raw) {
     if (character === '"') {
       if (quoted && raw[index + 1] === '"') {
         field += '"';
-        index++;
-      } else quoted = !quoted;
+          } else quoted = !quoted;
     } else if (character === ',' && !quoted) {
       row.push(field);
       field = '';
@@ -588,7 +588,7 @@ async function readEventCardMetadata(card) {
       (value ?? '').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
 
     const timeElement =
-      el.querySelector('.cell-time .time-since') ?? null;
+      el.querySelector('.cell-time .time-since') ?? el.querySelector('.cell-time') ?? null;
     console.log(`  Raw time element text: "${timeElement?.textContent ?? ''}"`);
 
     return {
@@ -598,7 +598,7 @@ async function readEventCardMetadata(card) {
   });
 }
 
-async function runForStorage(storagePath) {
+export async function runForStorage(storagePath, { session = null, phase = 'closed' } = {}) {
   const STORAGE = path.resolve(storagePath);
   const isFirstAccount = STORAGE === FIRST_ACCOUNT_STORAGE;
   const playerDirectory = await loadPlayerMappings();
@@ -625,146 +625,103 @@ async function runForStorage(storagePath) {
     for (const child of Object.values(value)) indexApiPlayers(child, seen);
   }
 
-  const browser = await chromium.launch({ headless: false });
-  const context = await browser.newContext({ storageState: STORAGE });
-  const page = await context.newPage();
-  page.on('response', response => {
-    const responseUrl = response.url();
-    if (responseUrl.includes('wordblitz-api') && !responseUrl.includes('/user/online')) {
-      response.json().then(indexApiPlayers).catch(() => {});
-    }
-  });
-  console.log('Opening Word Blitz lobby…');
-  await page.goto(FB_APP_PLAY_URL, {
-    waitUntil: 'domcontentloaded',
-    timeout: 120000,
-  });
+  let { browser, page, frame } = session || await openRankingSession(STORAGE);
+  const onResponse = response => {
+    if (response.url().includes('wordblitz-api') && !response.url().includes('/user/online'))
+      response.json().then(payload => indexApiPlayers(payload)).catch(() => {});
+  };
+  page.on('response', onResponse);
+  try {
+    await frame.waitForSelector('.cell-daily, .cell-event', { timeout: 90000 });
+    console.log('Event list detected.');
 
-  // 等待幾秒確保畫面穩定並偵測推播通知要求的 overlay
-  await page.waitForTimeout(5000);
-  const notifyBtn = page.locator('div[role="alertdialog"][aria-label="推播通知要求"] button:has-text("關閉")');
-  if (await notifyBtn.isVisible()) {
-    await notifyBtn.click();
-    console.log('✨ 已自動關閉推播通知要求。');
-    await page.waitForTimeout(1000);
-  }
+    const existingEvents = await readExistingEvents(OUTPUT_JSON);
+    const events = [];
+    const seen = new Set();
 
-  const iframeHandle = await page.waitForSelector('iframe#games_iframe_web', {
-    timeout: 60000,
-  });
-  let frame = await attachToGameFrame(await iframeHandle.contentFrame());
-  await dismissJoinRewardPopup(frame);
-  console.log('Game iframe ready.');
+    while (true) {
+      await frame.waitForSelector('.cell-daily, .cell-event', { timeout: 60000 });
+      const selected = await nextCard(frame, '.cell-event', phase, seen, readEventCardMetadata);
+      if (!selected) break;
+      const { card, metadata } = selected;
+      const title = normaliseWhitespace(metadata.title);
+      let eventDate = parseRelativeDate(metadata.relativeTime);
+      if (!eventDate) {
+        const month = await optionalText(card.locator('.month'));
+        const day = await optionalText(card.locator('.day'));
+        eventDate = parseRelativeDate(month + ' ' + day);
+      }
+      await card.scrollIntoViewIfNeeded().catch(() => { });
+      await card.click();
+      await enterLeaderboard(frame);
+      if (!eventDate) {
+        const month = await optionalText(frame.locator('.month'));
+        const day = await optionalText(frame.locator('.day'));
+        eventDate = parseRelativeDate(month + ' ' + day);
+      }
+      if (!eventDate) throw new Error('Cannot determine date for event: ' + title);
 
-  await frame.waitForSelector('.cell-event', { timeout: 90000 });
-  console.log('Event list detected.');
-
-  const existingEvents = await readExistingEvents(OUTPUT_JSON);
-  const events = [];
-  let index = 0;
-
-  while (true) {
-    await frame.waitForSelector('.cell-event', { timeout: 60000 });
-    const cards = await frame.$$('.cell-event');
-    if (index >= cards.length) break;
-
-    const card = cards[index];
-    const metadata = await readEventCardMetadata(card);
-    console.log(` Event ${index + 1}/${cards.length} metadata:`, metadata);
-    const title = normaliseWhitespace(metadata.title);
-    const eventDate =
-      parseRelativeDate(metadata.relativeTime) ??
-      'unknown';
-    const closed = isEventClosed(metadata, eventDate);
-
-    if (!closed) {
+      const rankings = await extractLeaderboard(frame, {
+        playerDirectory,
+        apiPlayersByName,
+        isFirstAccount,
+      });
       console.log(
-        `Skipping open event ${index + 1}/${cards.length}: ${title || 'Unknown'
-        }`
+        `  → captured ${rankings.length} player(s) for ${title || 'Unknown'
+        } (${eventDate})`,
       );
-      index++;
-      continue;
-    }
-
-    console.log(
-      `Processing event ${index + 1}/${cards.length}: ${title || 'Unknown'} (${eventDate})`
-    );
-
-    await card.scrollIntoViewIfNeeded().catch(() => { });
-    const clickSucceeded = await card
-      .click()
-      .then(() => true)
-      .catch(err => {
-        console.warn(`Unable to open "${title || 'Unknown'}": ${err.message}`);
-        return false;
+      events.push({
+        date: eventDate,
+        name: title,
+        rankings,
       });
-    if (!clickSucceeded) {
-      index++;
-      continue;
+
+      await fs.writeFile(OUTPUT_JSON, JSON.stringify(mergeEventsByDate(existingEvents, events), null, 2), 'utf8');
+
+      const backBtn = await frame.$('.icon-back');
+      if (backBtn) {
+        await backBtn.click();
+        await frame.waitForSelector('.cell-event', { timeout: 60000 });
+        await sleep(1000);
+      } else {
+        console.warn('Back button missing; reloading to restore event list.');
+        await page.reload({ waitUntil: 'domcontentloaded' });
+        const newIframeHandle = await page.waitForSelector('iframe#games_iframe_web', {
+          timeout: 60000,
+        });
+        frame = await attachToGameFrame(await newIframeHandle.contentFrame());
+        await dismissJoinRewardPopup(frame);
+        await frame.waitForSelector('.cell-event', { timeout: 60000 });
+        await sleep(1000);
+      }
+
+
     }
 
-    const allArenasBtn = await frame.$(
-      '.btn:has-text("All players"), .btn:has-text("All arenas")',
+    const mergedEvents = mergeEventsByDate(existingEvents, events);
+    await fs.writeFile(
+      OUTPUT_JSON,
+      JSON.stringify(mergedEvents, null, 2),
+      'utf8'
     );
-    if (allArenasBtn) {
-      await allArenasBtn.click().catch(() => { });
-      await sleep(2000);
-    }
-
-    await frame.waitForSelector('.rank-list-item', { timeout: 60000 });
-    await sleep(1000);
-
-    const rankings = await extractLeaderboard(frame, {
-      playerDirectory,
-      apiPlayersByName,
-      isFirstAccount,
-    });
-    console.log(
-      `  → captured ${rankings.length} player(s) for ${title || 'Unknown'
-      } (${eventDate})`,
-    );
-    events.push({
-      date: eventDate,
-      name: title,
-      rankings,
-    });
-
-    const backBtn = await frame.$('.icon-back');
-    if (backBtn) {
-      await backBtn.click();
-      await frame.waitForSelector('.cell-event', { timeout: 60000 });
-      await sleep(1000);
+    console.log(`Saved ${mergedEvents.length} events to ${OUTPUT_JSON}`);
+  } finally {
+    if (session) {
+      session.frame = frame;
+      page.off('response', onResponse);
     } else {
-      console.warn('Back button missing; reloading to restore event list.');
-      await page.reload({ waitUntil: 'domcontentloaded' });
-      const newIframeHandle = await page.waitForSelector('iframe#games_iframe_web', {
-        timeout: 60000,
-      });
-      frame = await attachToGameFrame(await newIframeHandle.contentFrame());
-      await dismissJoinRewardPopup(frame);
-      await frame.waitForSelector('.cell-event', { timeout: 60000 });
-      await sleep(1000);
+      await browser.close();
     }
-
-    index++;
   }
-
-  const mergedEvents = mergeEventsByDate(existingEvents, events);
-  await fs.writeFile(
-    OUTPUT_JSON,
-    JSON.stringify(mergedEvents, null, 2),
-    'utf8'
-  );
-  console.log(`Saved ${mergedEvents.length} events to ${OUTPUT_JSON}`);
-  await browser.close();
 }
 
-(async () => {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) (async () => {
   for (const storagePath of STORAGE_PATHS) {
     try {
-      await runForStorage(storagePath);
+      for (const phase of ['closed', 'results']) await runForStorage(storagePath, { phase });
     } catch (err) {
-      console.error(`Failed for ${storagePath}:`, err);
+      process.exitCode = 1;
+      throw err;
     }
   }
 })().catch(err => {

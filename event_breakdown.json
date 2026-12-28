@@ -46365,6 +46365,36 @@
         "id": "5-bonus-2026-12-09",
         "name": "5+ Bonus",
         "date": "2026-12-09"
+      },
+      {
+        "id": "blitz-round-2026-12-14",
+        "name": "Blitz Round",
+        "date": "2026-12-14"
+      },
+      {
+        "id": "evolution-2026-12-16",
+        "name": "Evolution",
+        "date": "2026-12-16"
+      },
+      {
+        "id": "inspiration-2026-12-19",
+        "name": "Inspiration",
+        "date": "2026-12-19"
+      },
+      {
+        "id": "4-words-2026-12-21",
+        "name": "4+ Words",
+        "date": "2026-12-21"
+      },
+      {
+        "id": "5-bonus-2026-12-23",
+        "name": "5+ Bonus",
+        "date": "2026-12-23"
+      },
+      {
+        "id": "quadruple-bonus-2026-12-26",
+        "name": "Quadruple Bonus",
+        "date": "2026-12-26"
       }
     ],
     "players": [
@@ -46392,10 +46422,40 @@
             "rank": 1,
             "score": 22391,
             "points": 60
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 2,
+            "score": 19576,
+            "points": 56
+          },
+          "evolution-2026-12-16": {
+            "rank": 1,
+            "score": 15163,
+            "points": 60
+          },
+          "inspiration-2026-12-19": {
+            "rank": 2,
+            "score": 18147,
+            "points": 56
+          },
+          "4-words-2026-12-21": {
+            "rank": 1,
+            "score": 15218,
+            "points": 60
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 1,
+            "score": 24144,
+            "points": 60
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 2,
+            "score": 26732,
+            "points": 56
           }
         },
-        "total": 240,
-        "totalScore": 64295
+        "total": 588,
+        "totalScore": 183275
       },
       {
         "playerId": "f33247461c13011c6c8465f7aed94ddc",
@@ -46421,10 +46481,40 @@
             "rank": 2,
             "score": 20756,
             "points": 56
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 1,
+            "score": 19773,
+            "points": 60
+          },
+          "evolution-2026-12-16": {
+            "rank": 2,
+            "score": 14775,
+            "points": 56
+          },
+          "inspiration-2026-12-19": {
+            "rank": 1,
+            "score": 18157,
+            "points": 60
+          },
+          "4-words-2026-12-21": {
+            "rank": 3,
+            "score": 13650,
+            "points": 52
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 2,
+            "score": 21281,
+            "points": 56
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 1,
+            "score": 27924,
+            "points": 60
           }
         },
-        "total": 220,
-        "totalScore": 61480
+        "total": 564,
+        "totalScore": 177040
       },
       {
         "playerId": "3b0f13b4cba146f2372524ff3b19c6fe",
@@ -46450,39 +46540,40 @@
             "rank": 3,
             "score": 19645,
             "points": 52
-          }
-        },
-        "total": 192,
-        "totalScore": 58493
-      },
-      {
-        "playerId": "f5b76a1207cd52e580007eb2d7fcc6fa",
-        "name": "Kevin Zhu",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/70351000-f5b76a1207cd52e580007eb2d7fcc6fa",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 3,
-            "score": 13432,
-            "points": 52
           },
-          "inspiration-2026-12-05": {
+          "blitz-round-2026-12-14": {
             "rank": 4,
-            "score": 16921,
+            "score": 16807,
             "points": 48
           },
-          "4-words-2026-12-07": {
-            "rank": 6,
-            "score": 7834,
-            "points": 40
+          "evolution-2026-12-16": {
+            "rank": 3,
+            "score": 14015,
+            "points": 52
           },
-          "5-bonus-2026-12-09": {
+          "inspiration-2026-12-19": {
             "rank": 5,
-            "score": 17559,
+            "score": 16047,
             "points": 44
+          },
+          "4-words-2026-12-21": {
+            "rank": 2,
+            "score": 14171,
+            "points": 56
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 3,
+            "score": 19945,
+            "points": 52
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 3,
+            "score": 25296,
+            "points": 52
           }
         },
-        "total": 184,
-        "totalScore": 55746
+        "total": 496,
+        "totalScore": 164774
       },
       {
         "playerId": "d920213885f59abd9b181514e8ed0231",
@@ -46508,39 +46599,99 @@
             "rank": 7,
             "score": 17386,
             "points": 36
-          }
-        },
-        "total": 164,
-        "totalScore": 55262
-      },
-      {
-        "playerId": "2923a7c3990777f6e12bacee960e1d72",
-        "name": "Michelle Wong",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/63652594-2923a7c3990777f6e12bacee960e1d72",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 8,
-            "score": 12350,
-            "points": 32
           },
-          "inspiration-2026-12-05": {
-            "rank": 9,
-            "score": 14757,
-            "points": 28
+          "blitz-round-2026-12-14": {
+            "rank": 3,
+            "score": 17493,
+            "points": 52
           },
-          "4-words-2026-12-07": {
+          "evolution-2026-12-16": {
             "rank": 5,
-            "score": 8052,
+            "score": 13494,
             "points": 44
           },
-          "5-bonus-2026-12-09": {
+          "inspiration-2026-12-19": {
+            "rank": 3,
+            "score": 17072,
+            "points": 52
+          },
+          "4-words-2026-12-21": {
+            "rank": 6,
+            "score": 11399,
+            "points": 40
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 5,
+            "score": 18520,
+            "points": 44
+          },
+          "quadruple-bonus-2026-12-26": {
             "rank": 4,
-            "score": 17902,
+            "score": 24836,
             "points": 48
           }
         },
-        "total": 152,
-        "totalScore": 53061
+        "total": 444,
+        "totalScore": 158076
+      },
+      {
+        "playerId": "f5b76a1207cd52e580007eb2d7fcc6fa",
+        "name": "Kevin Zhu",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/70351000-f5b76a1207cd52e580007eb2d7fcc6fa",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 3,
+            "score": 13432,
+            "points": 52
+          },
+          "inspiration-2026-12-05": {
+            "rank": 4,
+            "score": 16921,
+            "points": 48
+          },
+          "4-words-2026-12-07": {
+            "rank": 6,
+            "score": 7834,
+            "points": 40
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 5,
+            "score": 17559,
+            "points": 44
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 5,
+            "score": 16183,
+            "points": 44
+          },
+          "evolution-2026-12-16": {
+            "rank": 4,
+            "score": 13674,
+            "points": 48
+          },
+          "inspiration-2026-12-19": {
+            "rank": 15,
+            "score": 13606,
+            "points": 4
+          },
+          "4-words-2026-12-21": {
+            "rank": 11,
+            "score": 10425,
+            "points": 20
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 13,
+            "score": 15415,
+            "points": 12
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 6,
+            "score": 23935,
+            "points": 40
+          }
+        },
+        "total": 352,
+        "totalScore": 148984
       },
       {
         "playerId": "98610e86acb0a629da17f0993ec0fd50",
@@ -46566,34 +46717,40 @@
             "rank": 9,
             "score": 16700,
             "points": 28
-          }
-        },
-        "total": 140,
-        "totalScore": 52390
-      },
-      {
-        "playerId": "cb27ebcceb2fdb35c20b98ea31f76472",
-        "name": "Jacob Taylor",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/50714679-cb27ebcceb2fdb35c20b98ea31f76472",
-        "scores": {
-          "inspiration-2026-12-05": {
-            "rank": 5,
-            "score": 16578,
-            "points": 44
           },
-          "4-words-2026-12-07": {
+          "blitz-round-2026-12-14": {
             "rank": 7,
-            "score": 7737,
+            "score": 15660,
             "points": 36
           },
-          "5-bonus-2026-12-09": {
+          "evolution-2026-12-16": {
+            "rank": 7,
+            "score": 13183,
+            "points": 36
+          },
+          "inspiration-2026-12-19": {
             "rank": 6,
-            "score": 17513,
+            "score": 16044,
             "points": 40
+          },
+          "4-words-2026-12-21": {
+            "rank": 7,
+            "score": 11237,
+            "points": 36
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 7,
+            "score": 17322,
+            "points": 36
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 9,
+            "score": 21543,
+            "points": 28
           }
         },
-        "total": 120,
-        "totalScore": 41828
+        "total": 352,
+        "totalScore": 147379
       },
       {
         "playerId": "0f7455b7ea9925a9a50a2fa90060756d",
@@ -46619,10 +46776,138 @@
             "rank": 12,
             "score": 14990,
             "points": 16
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 9,
+            "score": 14991,
+            "points": 28
+          },
+          "evolution-2026-12-16": {
+            "rank": 6,
+            "score": 13334,
+            "points": 40
+          },
+          "inspiration-2026-12-19": {
+            "rank": 8,
+            "score": 15548,
+            "points": 32
+          },
+          "4-words-2026-12-21": {
+            "rank": 10,
+            "score": 10448,
+            "points": 24
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 8,
+            "score": 16333,
+            "points": 32
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 12,
+            "score": 20973,
+            "points": 16
           }
         },
-        "total": 116,
-        "totalScore": 50193
+        "total": 288,
+        "totalScore": 141820
+      },
+      {
+        "playerId": "2923a7c3990777f6e12bacee960e1d72",
+        "name": "Michelle Wong",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/63652594-2923a7c3990777f6e12bacee960e1d72",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 8,
+            "score": 12350,
+            "points": 32
+          },
+          "inspiration-2026-12-05": {
+            "rank": 9,
+            "score": 14757,
+            "points": 28
+          },
+          "4-words-2026-12-07": {
+            "rank": 5,
+            "score": 8052,
+            "points": 44
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 4,
+            "score": 17902,
+            "points": 48
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 11,
+            "score": 14679,
+            "points": 20
+          },
+          "evolution-2026-12-16": {
+            "rank": 8,
+            "score": 12761,
+            "points": 32
+          },
+          "inspiration-2026-12-19": {
+            "rank": 13,
+            "score": 14104,
+            "points": 12
+          },
+          "4-words-2026-12-21": {
+            "rank": 9,
+            "score": 10560,
+            "points": 28
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 12,
+            "score": 15558,
+            "points": 16
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 11,
+            "score": 21118,
+            "points": 20
+          }
+        },
+        "total": 280,
+        "totalScore": 141841
+      },
+      {
+        "playerId": "cb27ebcceb2fdb35c20b98ea31f76472",
+        "name": "Jacob Taylor",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/50714679-cb27ebcceb2fdb35c20b98ea31f76472",
+        "scores": {
+          "inspiration-2026-12-05": {
+            "rank": 5,
+            "score": 16578,
+            "points": 44
+          },
+          "4-words-2026-12-07": {
+            "rank": 7,
+            "score": 7737,
+            "points": 36
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 6,
+            "score": 17513,
+            "points": 40
+          },
+          "inspiration-2026-12-19": {
+            "rank": 4,
+            "score": 16469,
+            "points": 48
+          },
+          "4-words-2026-12-21": {
+            "rank": 4,
+            "score": 12725,
+            "points": 48
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 4,
+            "score": 18548,
+            "points": 48
+          }
+        },
+        "total": 264,
+        "totalScore": 89570
       },
       {
         "playerId": "a0055187308a6831e6d914375d961273",
@@ -46648,39 +46933,40 @@
             "rank": 8,
             "score": 16827,
             "points": 32
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 16,
+            "score": 12321,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 30,
+            "score": 1691,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 7,
+            "score": 15807,
+            "points": 36
+          },
+          "4-words-2026-12-21": {
+            "rank": 5,
+            "score": 11615,
+            "points": 44
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 6,
+            "score": 18270,
+            "points": 40
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 5,
+            "score": 24291,
+            "points": 44
           }
         },
-        "total": 92,
-        "totalScore": 41755
-      },
-      {
-        "playerId": "c8e2e46a7e6e8394b1aa20ef5aef061a",
-        "name": "Michael Lim",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/116109165-c8e2e46a7e6e8394b1aa20ef5aef061a",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 10,
-            "score": 12122,
-            "points": 24
-          },
-          "inspiration-2026-12-05": {
-            "rank": 13,
-            "score": 13745,
-            "points": 12
-          },
-          "4-words-2026-12-07": {
-            "rank": 13,
-            "score": 6865,
-            "points": 12
-          },
-          "5-bonus-2026-12-09": {
-            "rank": 11,
-            "score": 15989,
-            "points": 20
-          }
-        },
-        "total": 68,
-        "totalScore": 48721
+        "total": 256,
+        "totalScore": 125750
       },
       {
         "playerId": "676c8b8d1048a9b6f7dbb24b8c80b30c",
@@ -46706,10 +46992,99 @@
             "rank": 10,
             "score": 16570,
             "points": 24
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 6,
+            "score": 15881,
+            "points": 40
+          },
+          "evolution-2026-12-16": {
+            "rank": 9,
+            "score": 12755,
+            "points": 28
+          },
+          "inspiration-2026-12-19": {
+            "rank": 11,
+            "score": 14298,
+            "points": 20
+          },
+          "4-words-2026-12-21": {
+            "rank": 8,
+            "score": 11190,
+            "points": 32
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 14,
+            "score": 15188,
+            "points": 8
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 8,
+            "score": 21722,
+            "points": 32
           }
         },
-        "total": 68,
-        "totalScore": 48652
+        "total": 228,
+        "totalScore": 139686
+      },
+      {
+        "playerId": "c8e2e46a7e6e8394b1aa20ef5aef061a",
+        "name": "Michael Lim",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/116109165-c8e2e46a7e6e8394b1aa20ef5aef061a",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 10,
+            "score": 12122,
+            "points": 24
+          },
+          "inspiration-2026-12-05": {
+            "rank": 13,
+            "score": 13745,
+            "points": 12
+          },
+          "4-words-2026-12-07": {
+            "rank": 13,
+            "score": 6865,
+            "points": 12
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 11,
+            "score": 15989,
+            "points": 20
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 10,
+            "score": 14961,
+            "points": 24
+          },
+          "evolution-2026-12-16": {
+            "rank": 10,
+            "score": 12746,
+            "points": 24
+          },
+          "inspiration-2026-12-19": {
+            "rank": 9,
+            "score": 14766,
+            "points": 28
+          },
+          "4-words-2026-12-21": {
+            "rank": 13,
+            "score": 10310,
+            "points": 12
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 10,
+            "score": 15870,
+            "points": 24
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 7,
+            "score": 21826,
+            "points": 36
+          }
+        },
+        "total": 216,
+        "totalScore": 139200
       },
       {
         "playerId": "4c4b0872dc5e9964b8715ff68a609854",
@@ -46735,39 +47110,40 @@
             "rank": 13,
             "score": 14915,
             "points": 12
-          }
-        },
-        "total": 52,
-        "totalScore": 45467
-      },
-      {
-        "playerId": "630645abeeda490b1745d81ca6fa7850",
-        "name": "黃文宏",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/96424326-630645abeeda490b1745d81ca6fa7850",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 13,
-            "score": 11674,
-            "points": 12
           },
-          "inspiration-2026-12-05": {
+          "blitz-round-2026-12-14": {
+            "rank": 8,
+            "score": 15361,
+            "points": 32
+          },
+          "evolution-2026-12-16": {
             "rank": 11,
-            "score": 14037,
+            "score": 12555,
             "points": 20
           },
-          "4-words-2026-12-07": {
+          "inspiration-2026-12-19": {
+            "rank": 10,
+            "score": 14526,
+            "points": 24
+          },
+          "4-words-2026-12-21": {
             "rank": 15,
-            "score": 6616,
+            "score": 10115,
             "points": 4
           },
-          "5-bonus-2026-12-09": {
-            "rank": 17,
-            "score": 13624,
-            "points": 0
+          "5-bonus-2026-12-23": {
+            "rank": 11,
+            "score": 15676,
+            "points": 20
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 10,
+            "score": 21286,
+            "points": 24
           }
         },
-        "total": 36,
-        "totalScore": 45951
+        "total": 176,
+        "totalScore": 134986
       },
       {
         "playerId": "6db5d348a7fe7079e871fd8af0c91347",
@@ -46793,39 +47169,99 @@
             "rank": 23,
             "score": 9923,
             "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 12,
+            "score": 14516,
+            "points": 16
+          },
+          "evolution-2026-12-16": {
+            "rank": 13,
+            "score": 11563,
+            "points": 12
+          },
+          "inspiration-2026-12-19": {
+            "rank": 24,
+            "score": 9807,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 19,
+            "score": 8733,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 9,
+            "score": 16041,
+            "points": 28
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 26,
+            "score": 12862,
+            "points": 0
           }
         },
-        "total": 32,
-        "totalScore": 41769
+        "total": 88,
+        "totalScore": 115291
       },
       {
-        "playerId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-        "name": "Paula Jane",
-        "avatar": "",
+        "playerId": "630645abeeda490b1745d81ca6fa7850",
+        "name": "黃文宏",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/96424326-630645abeeda490b1745d81ca6fa7850",
         "scores": {
           "evolution-2026-12-02": {
-            "rank": 14,
-            "score": 11673,
-            "points": 8
+            "rank": 13,
+            "score": 11674,
+            "points": 12
           },
           "inspiration-2026-12-05": {
-            "rank": 20,
-            "score": 12173,
-            "points": 0
+            "rank": 11,
+            "score": 14037,
+            "points": 20
           },
           "4-words-2026-12-07": {
-            "rank": 17,
-            "score": 6290,
-            "points": 0
+            "rank": 15,
+            "score": 6616,
+            "points": 4
           },
           "5-bonus-2026-12-09": {
+            "rank": 17,
+            "score": 13624,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 18,
+            "score": 12151,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 12,
+            "score": 12372,
+            "points": 16
+          },
+          "inspiration-2026-12-19": {
             "rank": 14,
-            "score": 14738,
+            "score": 14037,
             "points": 8
+          },
+          "4-words-2026-12-21": {
+            "rank": 16,
+            "score": 9165,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 21,
+            "score": 13797,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 15,
+            "score": 18635,
+            "points": 4
           }
         },
-        "total": 16,
-        "totalScore": 44874
+        "total": 64,
+        "totalScore": 126108
       },
       {
         "playerId": "d247b8ebeefb0f030bcd0bc582720e9c",
@@ -46851,10 +47287,40 @@
             "rank": 15,
             "score": 14495,
             "points": 4
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 13,
+            "score": 14400,
+            "points": 12
+          },
+          "evolution-2026-12-16": {
+            "rank": 14,
+            "score": 11540,
+            "points": 8
+          },
+          "inspiration-2026-12-19": {
+            "rank": 12,
+            "score": 14118,
+            "points": 16
+          },
+          "4-words-2026-12-21": {
+            "rank": 21,
+            "score": 8405,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 17,
+            "score": 14179,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 16,
+            "score": 18525,
+            "points": 0
           }
         },
-        "total": 12,
-        "totalScore": 45285
+        "total": 48,
+        "totalScore": 126452
       },
       {
         "playerId": "82d7d89cdfdc4bd0f359b894e998cf98",
@@ -46880,34 +47346,99 @@
             "rank": 16,
             "score": 13954,
             "points": 0
-          }
-        },
-        "total": 12,
-        "totalScore": 45149
-      },
-      {
-        "playerId": "51c6f6019317c84ce59b2f83962da383",
-        "name": "Sharon Das",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/70319088-51c6f6019317c84ce59b2f83962da383",
-        "scores": {
-          "evolution-2026-12-02": {
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 14,
+            "score": 13463,
+            "points": 8
+          },
+          "evolution-2026-12-16": {
             "rank": 15,
-            "score": 11521,
+            "score": 11435,
             "points": 4
           },
-          "inspiration-2026-12-05": {
+          "inspiration-2026-12-19": {
+            "rank": 17,
+            "score": 12747,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 14,
+            "score": 10284,
+            "points": 8
+          },
+          "5-bonus-2026-12-23": {
             "rank": 19,
-            "score": 12376,
+            "score": 14132,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 13,
+            "score": 20684,
+            "points": 12
+          }
+        },
+        "total": 44,
+        "totalScore": 127894
+      },
+      {
+        "playerId": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "name": "Paula Jane",
+        "avatar": "",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 14,
+            "score": 11673,
+            "points": 8
+          },
+          "inspiration-2026-12-05": {
+            "rank": 20,
+            "score": 12173,
+            "points": 0
+          },
+          "4-words-2026-12-07": {
+            "rank": 17,
+            "score": 6290,
             "points": 0
           },
           "5-bonus-2026-12-09": {
-            "rank": 20,
-            "score": 13124,
+            "rank": 14,
+            "score": 14738,
+            "points": 8
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 15,
+            "score": 13003,
+            "points": 4
+          },
+          "evolution-2026-12-16": {
+            "rank": 16,
+            "score": 11401,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 18,
+            "score": 12179,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 12,
+            "score": 10350,
+            "points": 16
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 15,
+            "score": 14545,
+            "points": 4
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 18,
+            "score": 17489,
             "points": 0
           }
         },
-        "total": 4,
-        "totalScore": 37021
+        "total": 40,
+        "totalScore": 123841
       },
       {
         "playerId": "800eca46a100354927f4d80b577a8f0e",
@@ -46928,10 +47459,69 @@
             "rank": 19,
             "score": 13396,
             "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 19,
+            "score": 11680,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 17,
+            "score": 10847,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 20,
+            "score": 8562,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 23,
+            "score": 12391,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 14,
+            "score": 18813,
+            "points": 8
           }
         },
-        "total": 0,
-        "totalScore": 34695
+        "total": 8,
+        "totalScore": 96988
+      },
+      {
+        "playerId": "51c6f6019317c84ce59b2f83962da383",
+        "name": "Sharon Das",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/70319088-51c6f6019317c84ce59b2f83962da383",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 15,
+            "score": 11521,
+            "points": 4
+          },
+          "inspiration-2026-12-05": {
+            "rank": 19,
+            "score": 12376,
+            "points": 0
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 20,
+            "score": 13124,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 17,
+            "score": 8877,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 16,
+            "score": 14334,
+            "points": 0
+          }
+        },
+        "total": 4,
+        "totalScore": 60232
       },
       {
         "playerId": "5c503177549b22f55503ea69a5c77908",
@@ -46952,82 +47542,98 @@
             "rank": 16,
             "score": 6294,
             "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 28977
-      },
-      {
-        "playerId": "80a6071ed909d18dc4615b03b50adcc6",
-        "name": "Jeannie",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19740246-80a6071ed909d18dc4615b03b50adcc6",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 16,
-            "score": 11455,
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 22,
+            "score": 11150,
             "points": 0
           },
-          "5-bonus-2026-12-09": {
+          "evolution-2026-12-16": {
             "rank": 18,
-            "score": 13486,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 24941
-      },
-      {
-        "playerId": "03eb22e02ed8c526684e084b56c264dd",
-        "name": "Joe Birou",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/126490611-03eb22e02ed8c526684e084b56c264dd",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 29,
-            "score": 1738,
+            "score": 10747,
             "points": 0
           },
-          "inspiration-2026-12-05": {
-            "rank": 18,
-            "score": 12799,
-            "points": 0
-          },
-          "4-words-2026-12-07": {
+          "inspiration-2026-12-19": {
             "rank": 19,
-            "score": 6130,
+            "score": 11794,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 19,
+            "score": 16420,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 20667
+        "totalScore": 79088
       },
       {
-        "playerId": "name:All Players",
-        "name": "All Players",
-        "avatar": "",
+        "playerId": "fa4f087878c6b4623e74821656f628c5",
+        "name": "Vern Kakahi",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/48825207-fa4f087878c6b4623e74821656f628c5",
         "scores": {
-          "evolution-2026-12-02": {
-            "rank": 0,
-            "score": 6748,
-            "points": 0
-          },
           "inspiration-2026-12-05": {
-            "rank": 0,
-            "score": 4274,
+            "rank": 27,
+            "score": 10693,
             "points": 0
           },
-          "4-words-2026-12-07": {
-            "rank": 0,
-            "score": 2100,
+          "blitz-round-2026-12-14": {
+            "rank": 23,
+            "score": 10975,
             "points": 0
           },
-          "5-bonus-2026-12-09": {
-            "rank": 0,
-            "score": 4794,
+          "evolution-2026-12-16": {
+            "rank": 19,
+            "score": 10681,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 20,
+            "score": 11501,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 18,
+            "score": 8852,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 27,
+            "score": 9824,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 17916
+        "totalScore": 62526
+      },
+      {
+        "playerId": "7c725404ee3b78ec4dbf4c9aa7232e1a",
+        "name": "Jay Chai",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/17339371-7c725404ee3b78ec4dbf4c9aa7232e1a",
+        "scores": {
+          "5-bonus-2026-12-09": {
+            "rank": 22,
+            "score": 11165,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 20,
+            "score": 11599,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 21,
+            "score": 10571,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 20,
+            "score": 14096,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 47431
       },
       {
         "playerId": "name:Mary Rankin",
@@ -47053,29 +47659,176 @@
             "rank": 24,
             "score": 4956,
             "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 28,
+            "score": 2979,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 25,
+            "score": 6921,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 30,
+            "score": 4183,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 28,
+            "score": 3322,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 25,
+            "score": 4199,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 29,
+            "score": 7312,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 17702
+        "totalScore": 46618
       },
       {
-        "playerId": "c5c566db8c7fc2945582a24a02851082",
-        "name": "Kevin Howden",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/58066677-c5c566db8c7fc2945582a24a02851082",
+        "playerId": "name:All Players",
+        "name": "All Players",
+        "avatar": "",
         "scores": {
+          "evolution-2026-12-02": {
+            "rank": 0,
+            "score": 6748,
+            "points": 0
+          },
           "inspiration-2026-12-05": {
-            "rank": 21,
-            "score": 11863,
+            "rank": 0,
+            "score": 4274,
             "points": 0
           },
           "4-words-2026-12-07": {
-            "rank": 21,
-            "score": 5569,
+            "rank": 0,
+            "score": 2100,
+            "points": 0
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 0,
+            "score": 4794,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 0,
+            "score": 3288,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 0,
+            "score": 6739,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 0,
+            "score": 4321,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 0,
+            "score": 2887,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 0,
+            "score": 4528,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 0,
+            "score": 6643,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 17432
+        "totalScore": 46322
+      },
+      {
+        "playerId": "80a6071ed909d18dc4615b03b50adcc6",
+        "name": "Jeannie",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19740246-80a6071ed909d18dc4615b03b50adcc6",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 16,
+            "score": 11455,
+            "points": 0
+          },
+          "5-bonus-2026-12-09": {
+            "rank": 18,
+            "score": 13486,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 21,
+            "score": 11579,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 22,
+            "score": 8244,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 44764
+      },
+      {
+        "playerId": "b68a08ea0e49a741f5e9a46621f50aa2",
+        "name": "Charmz Sagrav",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20789772-b68a08ea0e49a741f5e9a46621f50aa2",
+        "scores": {
+          "inspiration-2026-12-05": {
+            "rank": 23,
+            "score": 11578,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 22,
+            "score": 12656,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 17,
+            "score": 17571,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 41805
+      },
+      {
+        "playerId": "ad341a634a459477df078eb245f948e6",
+        "name": "Yitzchak Shlomo Krepel",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/46346610-ad341a634a459477df078eb245f948e6",
+        "scores": {
+          "inspiration-2026-12-05": {
+            "rank": 17,
+            "score": 12876,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 17,
+            "score": 12267,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 16,
+            "score": 13160,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 38303
       },
       {
         "playerId": "af7ce3333c4c8229676bf7ef0dd32a8e",
@@ -47101,10 +47854,356 @@
             "rank": 26,
             "score": 3889,
             "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 29,
+            "score": 2490,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 27,
+            "score": 5907,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 32,
+            "score": 2584,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 29,
+            "score": 2602,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 26,
+            "score": 4094,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 35,
+            "score": 1739,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 15853
+        "totalScore": 35269
+      },
+      {
+        "playerId": "03eb22e02ed8c526684e084b56c264dd",
+        "name": "Joe Birou",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/126490611-03eb22e02ed8c526684e084b56c264dd",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 29,
+            "score": 1738,
+            "points": 0
+          },
+          "inspiration-2026-12-05": {
+            "rank": 18,
+            "score": 12799,
+            "points": 0
+          },
+          "4-words-2026-12-07": {
+            "rank": 19,
+            "score": 6130,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 18,
+            "score": 14175,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 34842
+      },
+      {
+        "playerId": "824f5426a0957ecb26741b1c7a713662",
+        "name": "Fred J Walsh",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/48619607-824f5426a0957ecb26741b1c7a713662",
+        "scores": {
+          "inspiration-2026-12-05": {
+            "rank": 26,
+            "score": 11024,
+            "points": 0
+          },
+          "4-words-2026-12-07": {
+            "rank": 34,
+            "score": 1182,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 28,
+            "score": 5701,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 22,
+            "score": 11011,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 34,
+            "score": 2661,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 31579
+      },
+      {
+        "playerId": "e455e647ad1de9774a8d728de7dd8c2c",
+        "name": "Debi Bell",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/37122610-e455e647ad1de9774a8d728de7dd8c2c",
+        "scores": {
+          "4-words-2026-12-07": {
+            "rank": 22,
+            "score": 5185,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 24,
+            "score": 6676,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 21,
+            "score": 15590,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 27451
+      },
+      {
+        "playerId": "cdfc2df2cbaf760f9e0b57c6f8603791",
+        "name": "Jules O'Neal",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20110540-cdfc2df2cbaf760f9e0b57c6f8603791",
+        "scores": {
+          "inspiration-2026-12-19": {
+            "rank": 21,
+            "score": 11470,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 22,
+            "score": 15586,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 27056
+      },
+      {
+        "playerId": "18422e7b12955f7ea7ee508c946d0668",
+        "name": "Kurt A. Pohlkötter",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20202457-18422e7b12955f7ea7ee508c946d0668",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 23,
+            "score": 7810,
+            "points": 0
+          },
+          "4-words-2026-12-07": {
+            "rank": 28,
+            "score": 2287,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 24,
+            "score": 7770,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 29,
+            "score": 6250,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 27,
+            "score": 2141,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 26258
+      },
+      {
+        "playerId": "c5c566db8c7fc2945582a24a02851082",
+        "name": "Kevin Howden",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/58066677-c5c566db8c7fc2945582a24a02851082",
+        "scores": {
+          "inspiration-2026-12-05": {
+            "rank": 21,
+            "score": 11863,
+            "points": 0
+          },
+          "4-words-2026-12-07": {
+            "rank": 21,
+            "score": 5569,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 29,
+            "score": 5676,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 23108
+      },
+      {
+        "playerId": "4029a4437becb4312348d7c83bdb4868",
+        "name": "Joseph Choi",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/47006333-4029a4437becb4312348d7c83bdb4868",
+        "scores": {
+          "5-bonus-2026-12-09": {
+            "rank": 21,
+            "score": 12251,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 20,
+            "score": 10576,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 22827
+      },
+      {
+        "playerId": "4e959007fc0b3837482c69596ac2e227",
+        "name": "Emma Drysdale",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/47862587-4e959007fc0b3837482c69596ac2e227",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 27,
+            "score": 4396,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 31,
+            "score": 2762,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 23,
+            "score": 15388,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 22546
+      },
+      {
+        "playerId": "72fa75a07f88a9fd77ee2af82e33efd3",
+        "name": "Katie Edwards",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/49531406-72fa75a07f88a9fd77ee2af82e33efd3",
+        "scores": {
+          "inspiration-2026-12-05": {
+            "rank": 25,
+            "score": 11172,
+            "points": 0
+          },
+          "inspiration-2026-12-19": {
+            "rank": 23,
+            "score": 10015,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 21187
+      },
+      {
+        "playerId": "name:LaTanya Anderson Smith",
+        "name": "LaTanya Anderson Smith",
+        "avatar": "",
+        "scores": {
+          "4-words-2026-12-07": {
+            "rank": 23,
+            "score": 4889,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 24,
+            "score": 15379,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 20268
+      },
+      {
+        "playerId": "776520d2b44d2c080c166ae50e0fda43",
+        "name": "Vanessa Anne",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/43992620-776520d2b44d2c080c166ae50e0fda43",
+        "scores": {
+          "evolution-2026-12-02": {
+            "rank": 26,
+            "score": 6929,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 25,
+            "score": 5352,
+            "points": 0
+          },
+          "evolution-2026-12-16": {
+            "rank": 26,
+            "score": 6701,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 18982
+      },
+      {
+        "playerId": "06dfa07d84f31fcdf22dc81349113e5f",
+        "name": "Kelschya V. Brice",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/53364807-06dfa07d84f31fcdf22dc81349113e5f",
+        "scores": {
+          "evolution-2026-12-16": {
+            "rank": 22,
+            "score": 10569,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 23,
+            "score": 6931,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 17500
+      },
+      {
+        "playerId": "ed53d63ca0084f8c553034c72ee3b2dc",
+        "name": "Chikuku Kateka",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/54082098-ed53d63ca0084f8c553034c72ee3b2dc",
+        "scores": {
+          "quadruple-bonus-2026-12-26": {
+            "rank": 20,
+            "score": 16142,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 16142
+      },
+      {
+        "playerId": "name:Nadia Shireen Siddiqi",
+        "name": "Nadia Shireen Siddiqi",
+        "avatar": "",
+        "scores": {
+          "quadruple-bonus-2026-12-26": {
+            "rank": 25,
+            "score": 15325,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 15325
       },
       {
         "playerId": "32a54cc071a51b310326dd53c0e592e8",
@@ -47126,93 +48225,23 @@
         "totalScore": 13757
       },
       {
-        "playerId": "ad341a634a459477df078eb245f948e6",
-        "name": "Yitzchak Shlomo Krepel",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/46346610-ad341a634a459477df078eb245f948e6",
+        "playerId": "65b4e7b5b440c67054386bddd9c2c007",
+        "name": "Marlene Diane Cecilia Flippen",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/49398654-65b4e7b5b440c67054386bddd9c2c007",
         "scores": {
-          "inspiration-2026-12-05": {
-            "rank": 17,
-            "score": 12876,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 12876
-      },
-      {
-        "playerId": "4029a4437becb4312348d7c83bdb4868",
-        "name": "Joseph Choi",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/47006333-4029a4437becb4312348d7c83bdb4868",
-        "scores": {
-          "5-bonus-2026-12-09": {
-            "rank": 21,
-            "score": 12251,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 12251
-      },
-      {
-        "playerId": "824f5426a0957ecb26741b1c7a713662",
-        "name": "Fred J Walsh",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/48619607-824f5426a0957ecb26741b1c7a713662",
-        "scores": {
-          "inspiration-2026-12-05": {
+          "blitz-round-2026-12-14": {
             "rank": 26,
-            "score": 11024,
+            "score": 5042,
             "points": 0
           },
-          "4-words-2026-12-07": {
-            "rank": 34,
-            "score": 1182,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 12206
-      },
-      {
-        "playerId": "b68a08ea0e49a741f5e9a46621f50aa2",
-        "name": "Charmz Sagrav",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20789772-b68a08ea0e49a741f5e9a46621f50aa2",
-        "scores": {
-          "inspiration-2026-12-05": {
+          "evolution-2026-12-16": {
             "rank": 23,
-            "score": 11578,
+            "score": 8038,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 11578
-      },
-      {
-        "playerId": "72fa75a07f88a9fd77ee2af82e33efd3",
-        "name": "Katie Edwards",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/49531406-72fa75a07f88a9fd77ee2af82e33efd3",
-        "scores": {
-          "inspiration-2026-12-05": {
-            "rank": 25,
-            "score": 11172,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 11172
-      },
-      {
-        "playerId": "7c725404ee3b78ec4dbf4c9aa7232e1a",
-        "name": "Jay Chai",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/17339371-7c725404ee3b78ec4dbf4c9aa7232e1a",
-        "scores": {
-          "5-bonus-2026-12-09": {
-            "rank": 22,
-            "score": 11165,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 11165
+        "totalScore": 13080
       },
       {
         "playerId": "name:Sarah Evelyn Laprade",
@@ -47223,43 +48252,62 @@
             "rank": 21,
             "score": 10902,
             "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 30,
+            "score": 1402,
+            "points": 0
           }
         },
         "total": 0,
-        "totalScore": 10902
+        "totalScore": 12304
       },
       {
-        "playerId": "fa4f087878c6b4623e74821656f628c5",
-        "name": "Vern Kakahi",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/48825207-fa4f087878c6b4623e74821656f628c5",
+        "playerId": "fdaa2e4e18937706b6ed39b8f806cb86",
+        "name": "Ck Khaw",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20259757-fdaa2e4e18937706b6ed39b8f806cb86",
         "scores": {
           "inspiration-2026-12-05": {
-            "rank": 27,
-            "score": 10693,
-            "points": 0
-          }
-        },
-        "total": 0,
-        "totalScore": 10693
-      },
-      {
-        "playerId": "18422e7b12955f7ea7ee508c946d0668",
-        "name": "Kurt A. Pohlkötter",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20202457-18422e7b12955f7ea7ee508c946d0668",
-        "scores": {
-          "evolution-2026-12-02": {
-            "rank": 23,
-            "score": 7810,
+            "rank": 32,
+            "score": 3809,
             "points": 0
           },
-          "4-words-2026-12-07": {
+          "inspiration-2026-12-19": {
             "rank": 28,
-            "score": 2287,
+            "score": 8016,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 10097
+        "totalScore": 11825
+      },
+      {
+        "playerId": "91c00e853e43dadbd6a5fedf16181d7c",
+        "name": "Heather Ritchie",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19953664-91c00e853e43dadbd6a5fedf16181d7c",
+        "scores": {
+          "inspiration-2026-12-19": {
+            "rank": 25,
+            "score": 8558,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 8558
+      },
+      {
+        "playerId": "092d0a8a0d1176ae891def5606e993c1",
+        "name": "Stephen Adei",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/19942300-092d0a8a0d1176ae891def5606e993c1",
+        "scores": {
+          "inspiration-2026-12-19": {
+            "rank": 26,
+            "score": 8345,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 8345
       },
       {
         "playerId": "18b91c4cc927705695a5e181839f408a",
@@ -47276,46 +48324,159 @@
         "totalScore": 8274
       },
       {
-        "playerId": "776520d2b44d2c080c166ae50e0fda43",
-        "name": "Vanessa Anne",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/43992620-776520d2b44d2c080c166ae50e0fda43",
+        "playerId": "name:Vicki Black",
+        "name": "Vicki Black",
+        "avatar": "",
         "scores": {
-          "evolution-2026-12-02": {
-            "rank": 26,
-            "score": 6929,
+          "quadruple-bonus-2026-12-26": {
+            "rank": 28,
+            "score": 8268,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 6929
+        "totalScore": 8268
       },
       {
-        "playerId": "e455e647ad1de9774a8d728de7dd8c2c",
-        "name": "Debi Bell",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/37122610-e455e647ad1de9774a8d728de7dd8c2c",
+        "playerId": "name:Laurie Shelby Macon",
+        "name": "Laurie Shelby Macon",
+        "avatar": "",
         "scores": {
-          "4-words-2026-12-07": {
-            "rank": 22,
-            "score": 5185,
+          "5-bonus-2026-12-23": {
+            "rank": 24,
+            "score": 8188,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 5185
+        "totalScore": 8188
       },
       {
-        "playerId": "name:LaTanya Anderson Smith",
-        "name": "LaTanya Anderson Smith",
+        "playerId": "8683ba6fafa38e7c88016fb31d717fac",
+        "name": "Kelly John",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/105433399-8683ba6fafa38e7c88016fb31d717fac",
+        "scores": {
+          "inspiration-2026-12-19": {
+            "rank": 27,
+            "score": 8037,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 8037
+      },
+      {
+        "playerId": "name:Jo",
+        "name": "Jo",
         "avatar": "",
         "scores": {
           "4-words-2026-12-07": {
-            "rank": 23,
-            "score": 4889,
+            "rank": 31,
+            "score": 1593,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 31,
+            "score": 5162,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 4889
+        "totalScore": 6755
+      },
+      {
+        "playerId": "name:Amy Moore",
+        "name": "Amy Moore",
+        "avatar": "",
+        "scores": {
+          "quadruple-bonus-2026-12-26": {
+            "rank": 30,
+            "score": 6482,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 6482
+      },
+      {
+        "playerId": "6c1dcb42648b016f4ebb87a627757cc2",
+        "name": "Emmanuel M. Baguio",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/46571486-6c1dcb42648b016f4ebb87a627757cc2",
+        "scores": {
+          "5-bonus-2026-12-09": {
+            "rank": 25,
+            "score": 4700,
+            "points": 0
+          },
+          "blitz-round-2026-12-14": {
+            "rank": 32,
+            "score": 987,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 5687
+      },
+      {
+        "playerId": "name:Leslie Johnson",
+        "name": "Leslie Johnson",
+        "avatar": "",
+        "scores": {
+          "4-words-2026-12-07": {
+            "rank": 30,
+            "score": 1709,
+            "points": 0
+          },
+          "quadruple-bonus-2026-12-26": {
+            "rank": 33,
+            "score": 3921,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 5630
+      },
+      {
+        "playerId": "name:George Paplos",
+        "name": "George Paplos",
+        "avatar": "",
+        "scores": {
+          "blitz-round-2026-12-14": {
+            "rank": 24,
+            "score": 5405,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 5405
+      },
+      {
+        "playerId": "0a531ad88bbcfdffaa035c8dd8526970",
+        "name": "Roy Carmon",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/78297147-0a531ad88bbcfdffaa035c8dd8526970",
+        "scores": {
+          "4-words-2026-12-21": {
+            "rank": 25,
+            "score": 5048,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 5048
+      },
+      {
+        "playerId": "name:Kevin Stephens",
+        "name": "Kevin Stephens",
+        "avatar": "",
+        "scores": {
+          "4-words-2026-12-21": {
+            "rank": 26,
+            "score": 5024,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 5024
       },
       {
         "playerId": "name:Shannon McCarthy",
@@ -47332,18 +48493,18 @@
         "totalScore": 4721
       },
       {
-        "playerId": "6c1dcb42648b016f4ebb87a627757cc2",
-        "name": "Emmanuel M. Baguio",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/46571486-6c1dcb42648b016f4ebb87a627757cc2",
+        "playerId": "6c7c3649b1dbfe3c89438b138986d789",
+        "name": "Alfred Brian Agaba",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/62274970-6c7c3649b1dbfe3c89438b138986d789",
         "scores": {
-          "5-bonus-2026-12-09": {
-            "rank": 25,
-            "score": 4700,
+          "4-words-2026-12-21": {
+            "rank": 27,
+            "score": 4712,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 4700
+        "totalScore": 4712
       },
       {
         "playerId": "name:Gail Snowden",
@@ -47360,6 +48521,30 @@
         "totalScore": 4596
       },
       {
+        "playerId": "9afda31748c57483a1da09d9cc0bd01e",
+        "name": "Nera M Ak",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20723020-9afda31748c57483a1da09d9cc0bd01e",
+        "scores": {
+          "4-words-2026-12-07": {
+            "rank": 35,
+            "score": 1018,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 30,
+            "score": 2561,
+            "points": 0
+          },
+          "5-bonus-2026-12-23": {
+            "rank": 28,
+            "score": 1006,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 4585
+      },
+      {
         "playerId": "name:Sara Penelope",
         "name": "Sara Penelope",
         "avatar": "",
@@ -47374,32 +48559,32 @@
         "totalScore": 4513
       },
       {
-        "playerId": "4e959007fc0b3837482c69596ac2e227",
-        "name": "Emma Drysdale",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/47862587-4e959007fc0b3837482c69596ac2e227",
+        "playerId": "d3d807cacfbc3e4f6ac48533b9b9d921",
+        "name": "Siobhan Pouteau",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/1404665-d3d807cacfbc3e4f6ac48533b9b9d921",
         "scores": {
-          "evolution-2026-12-02": {
+          "blitz-round-2026-12-14": {
             "rank": 27,
-            "score": 4396,
+            "score": 4454,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 4396
+        "totalScore": 4454
       },
       {
-        "playerId": "fdaa2e4e18937706b6ed39b8f806cb86",
-        "name": "Ck Khaw",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20259757-fdaa2e4e18937706b6ed39b8f806cb86",
+        "playerId": "name:Susan Taylor-Reichel",
+        "name": "Susan Taylor-Reichel",
+        "avatar": "",
         "scores": {
-          "inspiration-2026-12-05": {
+          "quadruple-bonus-2026-12-26": {
             "rank": 32,
-            "score": 3809,
+            "score": 4235,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 3809
+        "totalScore": 4235
       },
       {
         "playerId": "name:Louise Randall",
@@ -47430,32 +48615,37 @@
         "totalScore": 2331
       },
       {
-        "playerId": "name:Leslie Johnson",
-        "name": "Leslie Johnson",
+        "playerId": "name:Sarah Selwood",
+        "name": "Sarah Selwood",
         "avatar": "",
         "scores": {
-          "4-words-2026-12-07": {
-            "rank": 30,
-            "score": 1709,
+          "4-words-2026-12-21": {
+            "rank": 31,
+            "score": 2019,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 1709
+        "totalScore": 2019
       },
       {
-        "playerId": "name:Jo",
-        "name": "Jo",
-        "avatar": "",
+        "playerId": "c6e34012ec7c6b072ae8dff9e13bda9e",
+        "name": "Lynn Richards Trigilio Megquier",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/36267965-c6e34012ec7c6b072ae8dff9e13bda9e",
         "scores": {
           "4-words-2026-12-07": {
-            "rank": 31,
-            "score": 1593,
+            "rank": 36,
+            "score": 910,
+            "points": 0
+          },
+          "4-words-2026-12-21": {
+            "rank": 32,
+            "score": 948,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 1593
+        "totalScore": 1858
       },
       {
         "playerId": "name:Bonnie Hood Burks",
@@ -47472,32 +48662,46 @@
         "totalScore": 1458
       },
       {
-        "playerId": "9afda31748c57483a1da09d9cc0bd01e",
-        "name": "Nera M Ak",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20723020-9afda31748c57483a1da09d9cc0bd01e",
+        "playerId": "name:Brigid Bannon",
+        "name": "Brigid Bannon",
+        "avatar": "",
         "scores": {
-          "4-words-2026-12-07": {
-            "rank": 35,
-            "score": 1018,
+          "quadruple-bonus-2026-12-26": {
+            "rank": 36,
+            "score": 1198,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 1018
+        "totalScore": 1198
       },
       {
-        "playerId": "c6e34012ec7c6b072ae8dff9e13bda9e",
-        "name": "Lynn Richards Trigilio Megquier",
-        "avatar": "https://storage.googleapis.com/wbuserimages/prod/36267965-c6e34012ec7c6b072ae8dff9e13bda9e",
+        "playerId": "b0a560a0d1c794ed435fa0eb72e4c085",
+        "name": "Frank Stumbo",
+        "avatar": "https://storage.googleapis.com/wbuserimages/prod/20210115-b0a560a0d1c794ed435fa0eb72e4c085",
         "scores": {
-          "4-words-2026-12-07": {
-            "rank": 36,
-            "score": 910,
+          "blitz-round-2026-12-14": {
+            "rank": 31,
+            "score": 1052,
             "points": 0
           }
         },
         "total": 0,
-        "totalScore": 910
+        "totalScore": 1052
+      },
+      {
+        "playerId": "name:Michael K Lee",
+        "name": "Michael K Lee",
+        "avatar": "",
+        "scores": {
+          "5-bonus-2026-12-23": {
+            "rank": 29,
+            "score": 881,
+            "points": 0
+          }
+        },
+        "total": 0,
+        "totalScore": 881
       }
     ]
   }
